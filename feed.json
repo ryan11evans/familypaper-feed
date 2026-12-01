@@ -1,46 +1,46 @@
 {
  "schema_version": 2,
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "news": [
-  {
-   "emoji": "📚",
-   "tag": "Reading",
-   "headline": "More Time to Read for Fun at School",
-   "body": "Schools in England have been told that primary school children should get time every day to read for pleasure. The idea is to help kids see books as fun, not a chore. The plan came from the government's education leaders.",
-   "source_name": "BBC Newsround",
-   "url": "https://www.bbc.com/newsround/articles/c6greq2ex2xpo"
-  },
-  {
-   "emoji": "🐍",
-   "tag": "Animals",
-   "headline": "The Snakes That Cartwheel Away from Danger",
-   "body": "Tiny dwarf reed snakes can curl up and roll like a wheel to escape predators. Scientists say they can reach about 4 to 8 miles per hour when rolling, much faster than normal slithering. It is one of nature's strangest tricks!",
-   "source_name": "Smithsonian Magazine",
-   "url": "https://www.smithsonianmag.com/smart-news/these-snakes-can-cartwheel-away-from-danger-scientists-just-uncovered-how-the-slithering-creatures-perform-their-acrobatic-rolls-180989720/"
-  },
   {
    "emoji": "🪐",
    "tag": "Space",
-   "headline": "Spacecraft Settles In Around Mercury",
-   "body": "After an eight-year trip, the BepiColombo spacecraft is now circling Mercury, the planet closest to the Sun. A small software glitch cut one engine burn short, but engineers say it is safe and in a stable orbit.",
-   "source_name": "European Space Agency",
-   "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge"
+   "headline": "Four Planets Line Up Before Sunrise",
+   "body": "Mercury, Venus, Mars and Jupiter have been lining up in a diagonal row in the sky just before dawn. Venus is the brightest and easiest to spot. Mercury is low and the hardest to find.",
+   "source_name": "BBC Newsround",
+   "url": "https://www.bbc.co.uk/newsround/articles/cqkg7e40dw1do"
+  },
+  {
+   "emoji": "☄️",
+   "tag": "Space",
+   "headline": "New Photos Show a Moonlet After a Space Crash Test",
+   "body": "A spacecraft named Hera has taken new pictures of the asteroid moon Dimorphos. NASA's DART mission bumped it in 2022 to test how to protect Earth. The pictures show a flat spot about the size of a stadium.",
+   "source_name": "NASA Science",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/"
+  },
+  {
+   "emoji": "🐱",
+   "tag": "Wildlife",
+   "headline": "Scientists Find Five New Kinds of Animals",
+   "body": "In 2026, scientists named lots of new animals. They include a masked monkey in Congo, a wild cat in Bolivia, a crab that wears a sponge like a hat, and a deep-sea ghost shark.",
+   "source_name": "BBC Newsround",
+   "url": "https://www.bbc.co.uk/newsround/articles/cm9w4eq80q72o"
   }
  ],
- "fun_fact": "Starfish have no brain and no blood! ⭐",
+ "fun_fact": "Penguins can drink salt water! A special gland above their eyes filters out the salt. 🐧",
  "joke": {
-  "q": "What do you call cheese that isn't yours?",
-  "a": "Nacho cheese! 🧀"
+  "q": "Why did the snowman bring a broom to the party?",
+  "a": "He wanted to sweep everyone off their feet! ⛄"
  },
  "riddle": {
-  "q": "What has to be broken before you can use it?",
-  "a": "An egg! 🥚"
+  "q": "What has a ring but no finger, and you answer it when it calls?",
+  "a": "A telephone! 📞"
  },
  "word_of_the_day": {
-  "word": "glitch",
-  "meaning": "a small problem that makes something stop working right",
-  "sentence": "A tiny glitch made the game freeze."
+  "word": "protect",
+  "meaning": "to keep something safe from harm",
+  "sentence": "Zoo workers protect rare animals."
  },
- "this_day_in_history": "On November 30, 1835, Samuel Clemens, who wrote as Mark Twain, was born. He wrote The Adventures of Tom Sawyer. 📖",
- "did_you_know": "Mercury zips around the Sun in just 88 Earth days, so its year is shorter than three months! ☀️"
+ "this_day_in_history": "On December 1, 1955, Rosa Parks bravely stood up for fairness on a bus in Montgomery, Alabama, helping inspire a movement for equal rights. 🚌",
+ "did_you_know": "December is the first month of winter in the northern half of the world, but summer in the southern half! ❄️"
 }
