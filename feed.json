@@ -1,46 +1,46 @@
 {
  "schema_version": 2,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "news": [
   {
-   "emoji": "🪐",
+   "emoji": "🚀",
    "tag": "Space",
-   "headline": "Four Planets Line Up Before Sunrise",
-   "body": "Mercury, Venus, Mars and Jupiter have been lining up in a diagonal row in the sky just before dawn. Venus is the brightest and easiest to spot. Mercury is low and the hardest to find.",
-   "source_name": "BBC Newsround",
-   "url": "https://www.bbc.co.uk/newsround/articles/cqkg7e40dw1do"
-  },
-  {
-   "emoji": "☄️",
-   "tag": "Space",
-   "headline": "New Photos Show a Moonlet After a Space Crash Test",
-   "body": "A spacecraft named Hera has taken new pictures of the asteroid moon Dimorphos. NASA's DART mission bumped it in 2022 to test how to protect Earth. The pictures show a flat spot about the size of a stadium.",
+   "headline": "Europa Clipper Zooms Past Earth Tomorrow",
+   "body": "NASA's Europa Clipper spacecraft will fly close to Earth on December 3. It will use Earth's gravity like a slingshot to speed up on its trip to Jupiter's icy moon Europa. It should arrive in 2030.",
    "source_name": "NASA Science",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/"
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
   },
   {
-   "emoji": "🐱",
+   "emoji": "🌠",
+   "tag": "Space",
+   "headline": "Geminids Meteor Shower Peaks Dec. 13-14",
+   "body": "One of the best meteor showers of the year will light up the night sky. The Moon will set early, so the sky will be extra dark for watching shooting stars. Bundle up and look up!",
+   "source_name": "NASA Science",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+  },
+  {
+   "emoji": "🐸",
    "tag": "Wildlife",
-   "headline": "Scientists Find Five New Kinds of Animals",
-   "body": "In 2026, scientists named lots of new animals. They include a masked monkey in Congo, a wild cat in Bolivia, a crab that wears a sponge like a hat, and a deep-sea ghost shark.",
-   "source_name": "BBC Newsround",
-   "url": "https://www.bbc.co.uk/newsround/articles/cm9w4eq80q72o"
+   "headline": "Frogs Return Home to an Australian Wetland",
+   "body": "About 40 southern bell frogs have been placed back at Currency Creek in South Australia. The wetland was restored so the frogs have a safe place to live again.",
+   "source_name": "Tazzora",
+   "url": "https://www.tazzora.com/classroom/week/2026-11-30"
   }
  ],
- "fun_fact": "Penguins can drink salt water! A special gland above their eyes filters out the salt. 🐧",
+ "fun_fact": "Koalas sleep up to 20 hours a day! 🐨",
  "joke": {
-  "q": "Why did the snowman bring a broom to the party?",
-  "a": "He wanted to sweep everyone off their feet! ⛄"
+  "q": "What do you call a bear with no teeth?",
+  "a": "A gummy bear! 🐻"
  },
  "riddle": {
-  "q": "What has a ring but no finger, and you answer it when it calls?",
-  "a": "A telephone! 📞"
+  "q": "What has a bed but never sleeps, and a mouth but never eats?",
+  "a": "A river! 🏞️"
  },
  "word_of_the_day": {
-  "word": "protect",
-  "meaning": "to keep something safe from harm",
-  "sentence": "Zoo workers protect rare animals."
+  "word": "migrate",
+  "meaning": "to travel from one place to another, often with the seasons",
+  "sentence": "Many birds migrate south for the winter."
  },
- "this_day_in_history": "On December 1, 1955, Rosa Parks bravely stood up for fairness on a bus in Montgomery, Alabama, helping inspire a movement for equal rights. 🚌",
- "did_you_know": "December is the first month of winter in the northern half of the world, but summer in the southern half! ❄️"
+ "this_day_in_history": "On December 2, 1942, scientists in Chicago started the first self-sustaining nuclear reactor, a big step in the history of science. 🔬",
+ "did_you_know": "There is no sound in space, because sound needs air to travel through! 🚀"
 }
