@@ -1,46 +1,46 @@
 {
  "schema_version": 2,
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "news": [
   {
-   "emoji": "🚀",
-   "tag": "Space",
-   "headline": "Europa Clipper Zooms Past Earth Tomorrow",
-   "body": "NASA's Europa Clipper spacecraft will fly close to Earth on December 3. It will use Earth's gravity like a slingshot to speed up on its trip to Jupiter's icy moon Europa. It should arrive in 2030.",
-   "source_name": "NASA Science",
-   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+   "emoji": "🐻",
+   "tag": "Science",
+   "headline": "Tiny Water Bears Have a Super Survival Trick",
+   "body": "Tardigrades, tiny eight-legged animals nicknamed water bears, can survive for years with no water. Scientists found that when they dry out, the inside of their cells turns into a glass-like state that protects them. Then they bounce back when water returns!",
+   "source_name": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-03916-0"
   },
   {
-   "emoji": "🌠",
-   "tag": "Space",
-   "headline": "Geminids Meteor Shower Peaks Dec. 13-14",
-   "body": "One of the best meteor showers of the year will light up the night sky. The Moon will set early, so the sky will be extra dark for watching shooting stars. Bundle up and look up!",
-   "source_name": "NASA Science",
-   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+   "emoji": "🦔",
+   "tag": "Animals",
+   "headline": "Tiny Porcupines Glow Under UV Light",
+   "body": "Scientists filmed Mexican hairy dwarf porcupines glowing bright colors under ultraviolet light for the first time. Many animals have hidden glowing powers we can't see with just our eyes.",
+   "source_name": "Live Science",
+   "url": "https://www.livescience.com/animals/land-mammals/mexican-hairy-dwarf-porcupines-glow-bright-colors-under-uv-light-and-scientists-have-captured-it-on-camera-for-the-first-time"
   },
   {
-   "emoji": "🐸",
+   "emoji": "🦎",
    "tag": "Wildlife",
-   "headline": "Frogs Return Home to an Australian Wetland",
-   "body": "About 40 southern bell frogs have been placed back at Currency Creek in South Australia. The wetland was restored so the frogs have a safe place to live again.",
-   "source_name": "Tazzora",
-   "url": "https://www.tazzora.com/classroom/week/2026-11-30"
+   "headline": "Jamaica's Native Iguana Is Making a Comeback",
+   "body": "Conservationists in Jamaica are celebrating a big milestone in bringing back the Jamaican rock iguana, once thought to be extinct. Helpers raise young iguanas and release them into the wild.",
+   "source_name": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/"
   }
  ],
- "fun_fact": "Koalas sleep up to 20 hours a day! 🐨",
+ "fun_fact": "A group of porcupines is called a prickle! 🦔",
  "joke": {
-  "q": "What do you call a bear with no teeth?",
-  "a": "A gummy bear! 🐻"
+  "q": "What do you call a dinosaur with a great vocabulary?",
+  "a": "A thesaurus! 🦖"
  },
  "riddle": {
-  "q": "What has a bed but never sleeps, and a mouth but never eats?",
-  "a": "A river! 🏞️"
+  "q": "What has a tongue but cannot talk, and has laces but cannot dance?",
+  "a": "A shoe! 👟"
  },
  "word_of_the_day": {
-  "word": "migrate",
-  "meaning": "to travel from one place to another, often with the seasons",
-  "sentence": "Many birds migrate south for the winter."
+  "word": "glimmer",
+  "meaning": "a faint, shimmering light",
+  "sentence": "We saw a glimmer of light in the dark cave."
  },
- "this_day_in_history": "On December 2, 1942, scientists in Chicago started the first self-sustaining nuclear reactor, a big step in the history of science. 🔬",
- "did_you_know": "There is no sound in space, because sound needs air to travel through! 🚀"
+ "this_day_in_history": "On December 3, 1967, surgeon Dr. Christiaan Barnard in South Africa performed the first human heart transplant, a big moment in medicine. ❤️",
+ "did_you_know": "Your tongue print is as unique as your fingerprint! 👅"
 }
