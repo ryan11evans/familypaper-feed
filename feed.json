@@ -1,46 +1,46 @@
 {
  "schema_version": 2,
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "news": [
   {
-   "emoji": "🐻",
+   "emoji": "🦑",
    "tag": "Science",
-   "headline": "Tiny Water Bears Have a Super Survival Trick",
-   "body": "Tardigrades, tiny eight-legged animals nicknamed water bears, can survive for years with no water. Scientists found that when they dry out, the inside of their cells turns into a glass-like state that protects them. Then they bounce back when water returns!",
-   "source_name": "Nature",
-   "url": "https://www.nature.com/articles/d41586-026-03916-0"
+   "headline": "Baby Squid Brains Grow in a Surprising Way",
+   "body": "Squids, octopuses and cuttlefish have some of the biggest brains of any animals without backbones. Scientists just found that most of their brain cells start outside the brain and travel in as the babies grow up!",
+   "source_name": "Science (AAAS)",
+   "url": "https://www.science.org/content/article/cephalopods-grow-big-brains-totally-unexpected-way"
   },
   {
-   "emoji": "🦔",
-   "tag": "Animals",
-   "headline": "Tiny Porcupines Glow Under UV Light",
-   "body": "Scientists filmed Mexican hairy dwarf porcupines glowing bright colors under ultraviolet light for the first time. Many animals have hidden glowing powers we can't see with just our eyes.",
-   "source_name": "Live Science",
-   "url": "https://www.livescience.com/animals/land-mammals/mexican-hairy-dwarf-porcupines-glow-bright-colors-under-uv-light-and-scientists-have-captured-it-on-camera-for-the-first-time"
+   "emoji": "🎨",
+   "tag": "Space",
+   "headline": "A Five-Year-Old's Art Is Going to Space",
+   "body": "A five-year-old artist named Lilo won a contest from the European Space Agency. Lilo's drawing of a new Earth, with a smiley face, planets and a rocket, will decorate the rocket that launches the PLATO space telescope in 2027.",
+   "source_name": "Space.com",
+   "url": "https://www.space.com/space-exploration/kids-find-alien-earths-through-art-space-photo-of-the-day-for-dec-2-2026"
   },
   {
-   "emoji": "🦎",
-   "tag": "Wildlife",
-   "headline": "Jamaica's Native Iguana Is Making a Comeback",
-   "body": "Conservationists in Jamaica are celebrating a big milestone in bringing back the Jamaican rock iguana, once thought to be extinct. Helpers raise young iguanas and release them into the wild.",
-   "source_name": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/"
+   "emoji": "🚀",
+   "tag": "Space",
+   "headline": "Europa Clipper Zooms Past Earth",
+   "body": "NASA's Europa Clipper spacecraft swung past Earth to get a speed boost and test its instruments. It is on its way to study Jupiter's icy moon Europa, arriving in 2030.",
+   "source_name": "NASA",
+   "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
   }
  ],
- "fun_fact": "A group of porcupines is called a prickle! 🦔",
+ "fun_fact": "A snail can sleep for up to three years! 🐌",
  "joke": {
-  "q": "What do you call a dinosaur with a great vocabulary?",
-  "a": "A thesaurus! 🦖"
+  "q": "What do you call a bear with no teeth?",
+  "a": "A gummy bear! 🐻"
  },
  "riddle": {
-  "q": "What has a tongue but cannot talk, and has laces but cannot dance?",
-  "a": "A shoe! 👟"
+  "q": "What month of the year has 28 days?",
+  "a": "All of them! 📅"
  },
  "word_of_the_day": {
-  "word": "glimmer",
-  "meaning": "a faint, shimmering light",
-  "sentence": "We saw a glimmer of light in the dark cave."
+  "word": "sparkle",
+  "meaning": "to shine with tiny flashes of light",
+  "sentence": "The frost made the grass sparkle in the morning sun."
  },
- "this_day_in_history": "On December 3, 1967, surgeon Dr. Christiaan Barnard in South Africa performed the first human heart transplant, a big moment in medicine. ❤️",
- "did_you_know": "Your tongue print is as unique as your fingerprint! 👅"
+ "this_day_in_history": "On December 4, 1872, the ship Mary Celeste was found drifting at sea with no one aboard, a mystery sailors still talk about. ⛵",
+ "did_you_know": "A bolt of lightning is hotter than the surface of the sun! ⚡"
 }
