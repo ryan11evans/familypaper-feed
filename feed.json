@@ -1,46 +1,38 @@
 {
  "schema_version": 2,
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "news": [
   {
-   "emoji": "🦑",
-   "tag": "Science",
-   "headline": "Baby Squid Brains Grow in a Surprising Way",
-   "body": "Squids, octopuses and cuttlefish have some of the biggest brains of any animals without backbones. Scientists just found that most of their brain cells start outside the brain and travel in as the babies grow up!",
-   "source_name": "Science (AAAS)",
-   "url": "https://www.science.org/content/article/cephalopods-grow-big-brains-totally-unexpected-way"
+   "emoji": "🔭",
+   "tag": "Space",
+   "headline": "A Giant Star Map Has 2.8 Billion Stars",
+   "body": "Scientists released a huge new map of our galaxy made by a space telescope called Gaia. It shows 2.8 billion stars, 23 sleeping black holes, and thousands of possible new planets, some that circle two stars at once!",
+   "source_name": "Kiwi Kids News",
+   "url": "https://www.kiwikidsnews.co.nz/space-telescope-maps-2-8-billion-stars/"
   },
   {
-   "emoji": "🎨",
-   "tag": "Space",
-   "headline": "A Five-Year-Old's Art Is Going to Space",
-   "body": "A five-year-old artist named Lilo won a contest from the European Space Agency. Lilo's drawing of a new Earth, with a smiley face, planets and a rocket, will decorate the rocket that launches the PLATO space telescope in 2027.",
-   "source_name": "Space.com",
-   "url": "https://www.space.com/space-exploration/kids-find-alien-earths-through-art-space-photo-of-the-day-for-dec-2-2026"
-  },
-  {
-   "emoji": "🚀",
-   "tag": "Space",
-   "headline": "Europa Clipper Zooms Past Earth",
-   "body": "NASA's Europa Clipper spacecraft swung past Earth to get a speed boost and test its instruments. It is on its way to study Jupiter's icy moon Europa, arriving in 2030.",
-   "source_name": "NASA",
-   "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+   "emoji": "🐦",
+   "tag": "Animals",
+   "headline": "Rare Secretary Bird Chicks Hatch at a UK Zoo",
+   "body": "Five baby secretary birds hatched at Chester Zoo in England for the very first time. These tall African birds are endangered, so the chicks are great news for their future.",
+   "source_name": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/africas-rarest-birds-just-hatched-in-uk-zoo/"
   }
  ],
- "fun_fact": "A snail can sleep for up to three years! 🐌",
+ "fun_fact": "Sloths can hold their breath for up to 40 minutes underwater! 🦥",
  "joke": {
-  "q": "What do you call a bear with no teeth?",
-  "a": "A gummy bear! 🐻"
+  "q": "What do you call a sleeping bull at the library?",
+  "a": "A bulldozer with a book! 📚"
  },
  "riddle": {
-  "q": "What month of the year has 28 days?",
-  "a": "All of them! 📅"
+  "q": "What can run but never walks, and has a bed but never sleeps?",
+  "a": "A river! 🌊"
  },
  "word_of_the_day": {
-  "word": "sparkle",
-  "meaning": "to shine with tiny flashes of light",
-  "sentence": "The frost made the grass sparkle in the morning sun."
+  "word": "galaxy",
+  "meaning": "a huge group of stars, gas and dust held together by gravity",
+  "sentence": "Our solar system lives inside the Milky Way galaxy."
  },
- "this_day_in_history": "On December 4, 1872, the ship Mary Celeste was found drifting at sea with no one aboard, a mystery sailors still talk about. ⛵",
- "did_you_know": "A bolt of lightning is hotter than the surface of the sun! ⚡"
+ "this_day_in_history": "On December 5, 1901, Walt Disney, the creator of Mickey Mouse, was born in Chicago. 🐭",
+ "did_you_know": "Secretary birds can stomp the ground with their strong legs to catch snakes and bugs! 🦅"
 }
