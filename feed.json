@@ -1,38 +1,38 @@
 {
  "schema_version": 2,
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "news": [
   {
-   "emoji": "🔭",
-   "tag": "Space",
-   "headline": "A Giant Star Map Has 2.8 Billion Stars",
-   "body": "Scientists released a huge new map of our galaxy made by a space telescope called Gaia. It shows 2.8 billion stars, 23 sleeping black holes, and thousands of possible new planets, some that circle two stars at once!",
-   "source_name": "Kiwi Kids News",
-   "url": "https://www.kiwikidsnews.co.nz/space-telescope-maps-2-8-billion-stars/"
+   "emoji": "🦌",
+   "tag": "Animals",
+   "headline": "A Giant Bridge Helps Wildlife Cross a Busy Highway",
+   "body": "A huge new wildlife bridge opened in Agoura Hills, California. It stretches over 10 lanes of traffic so animals like deer and mountain lions can cross safely between protected natural areas.",
+   "source_name": "NewsForKids.net",
+   "url": "https://newsforkids.net/"
   },
   {
-   "emoji": "🐦",
-   "tag": "Animals",
-   "headline": "Rare Secretary Bird Chicks Hatch at a UK Zoo",
-   "body": "Five baby secretary birds hatched at Chester Zoo in England for the very first time. These tall African birds are endangered, so the chicks are great news for their future.",
-   "source_name": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/africas-rarest-birds-just-hatched-in-uk-zoo/"
+   "emoji": "🦀",
+   "tag": "Nature",
+   "headline": "100 Million Red Crabs March Across Christmas Island",
+   "body": "Every year, red crabs scuttle from the forest to the ocean to lay their eggs. This year about one hundred million are on the move, and the island looks like it has a red river flowing through it!",
+   "source_name": "ABC Kids listen",
+   "url": "https://www.abc.net.au/kidslisten/programs/news-time/hidden-planet-and-crab-chaos/107458296"
   }
  ],
- "fun_fact": "Sloths can hold their breath for up to 40 minutes underwater! 🦥",
+ "fun_fact": "A group of flamingos is called a flamboyance! 🦩",
  "joke": {
-  "q": "What do you call a sleeping bull at the library?",
-  "a": "A bulldozer with a book! 📚"
+  "q": "Why did the teddy bear say no to dessert?",
+  "a": "Because she was already stuffed! 🧸"
  },
  "riddle": {
-  "q": "What can run but never walks, and has a bed but never sleeps?",
-  "a": "A river! 🌊"
+  "q": "What has hands but cannot clap?",
+  "a": "A clock! ⏰"
  },
  "word_of_the_day": {
-  "word": "galaxy",
-  "meaning": "a huge group of stars, gas and dust held together by gravity",
-  "sentence": "Our solar system lives inside the Milky Way galaxy."
+  "word": "crossing",
+  "meaning": "a place where people or animals can safely go across something",
+  "sentence": "The new crossing helps deer get over the highway."
  },
- "this_day_in_history": "On December 5, 1901, Walt Disney, the creator of Mickey Mouse, was born in Chicago. 🐭",
- "did_you_know": "Secretary birds can stomp the ground with their strong legs to catch snakes and bugs! 🦅"
+ "this_day_in_history": "On December 6, 1877, Thomas Edison first recorded a human voice, reciting 'Mary Had a Little Lamb' on his phonograph. 🎙️",
+ "did_you_know": "Octopuses have three hearts! 🐙"
 }
