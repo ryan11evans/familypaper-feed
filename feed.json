@@ -1,38 +1,46 @@
 {
  "schema_version": 2,
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "news": [
   {
-   "emoji": "🐺",
-   "tag": "Animals",
-   "headline": "Wolves Help Blueberries Grow",
-   "body": "Scientists in Minnesota found that blueberry seeds eaten by gray wolves sprouted faster than seeds no animal had eaten. 96% of the wolf-eaten seeds sprouted, compared with 69% of the others. Wolves travel far, so they may help start new berry patches!",
-   "source_name": "Mongabay Kids",
-   "url": "https://kids.mongabay.com/wolves-eat-blueberries-and-help-them-grow/"
+   "emoji": "🔭",
+   "tag": "Space",
+   "headline": "NASA's New Telescope Shares Its First Pictures",
+   "body": "NASA's Nancy Grace Roman Space Telescope just showed off its first images, including a star-studded view of the Carina Nebula. Roman can see a slice of sky more than 100 times wider than Hubble, and its biggest new picture holds more than 10 billion pixels!",
+   "source_name": "NASA",
+   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
   },
   {
-   "emoji": "🪼",
-   "tag": "Ocean",
-   "headline": "31 New Species Found Deep Off Brazil",
-   "body": "Scientists used an underwater robot called an ROV to explore a dim part of the South Atlantic Ocean. In just two weeks they discovered 31 new species, including 9 jellyfish!",
-   "source_name": "Mongabay Kids",
-   "url": "https://kids.mongabay.com/31-cool-new-species-discovered-off-brazils-coast/"
+   "emoji": "🐶",
+   "tag": "Animals",
+   "headline": "A Dog Named Billie Knows 70 Toy Names",
+   "body": "Billie, a kelpie and border collie mix in Australia, can find about 70 different toys when someone says their names. Scientists call dogs like Billie \"gifted word learners,\" and only about 70 dogs in the world are known to have this rare skill.",
+   "source_name": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-08/billie-australia-first-gifted-word-learner-dog/107409350"
+  },
+  {
+   "emoji": "🐹",
+   "tag": "Animals",
+   "headline": "Surprise! Nine Marmots Found in a New Home",
+   "body": "Researchers on Vancouver Island found a surprise colony of nine Vancouver Island marmots, including five babies, in a spot they thought was empty. The rare animals look plump and healthy, so there may be more hidden colonies out there.",
+   "source_name": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/british-columbia/marmot-vancouver-island-colony-9.7448407"
   }
  ],
- "fun_fact": "Honey never spoils, and jars of it found in ancient tombs were still good to eat! 🍯",
+ "fun_fact": "Goats have sideways, rectangle-shaped pupils that help them see almost all the way around! 🐐",
  "joke": {
-  "q": "Why do bees have sticky hair?",
-  "a": "Because they use honeycombs! 🐝"
+  "q": "Why did the puppy sit in the shade?",
+  "a": "Because it didn't want to be a hot dog! 🐶"
  },
  "riddle": {
-  "q": "What has one eye but cannot see?",
-  "a": "A needle! 🪡"
+  "q": "What goes up and down but never moves?",
+  "a": "Stairs! 🪜"
  },
  "word_of_the_day": {
-  "word": "sprout",
-  "meaning": "to start to grow, like a seed becoming a small plant",
-  "sentence": "The bean seeds began to sprout in the sunny window."
+  "word": "panoramic",
+  "meaning": "showing a wide view of everything around",
+  "sentence": "The new space telescope took a panoramic picture full of stars."
  },
- "this_day_in_history": "On December 7, 1787, Delaware became the first state to approve the U.S. Constitution, earning it the nickname 'The First State.' 🇺🇸",
- "did_you_know": "Jellyfish have no brain, no heart, and no bones! 🪼"
+ "this_day_in_history": "On December 8, 1660, a woman acted on a public stage in England for the first time, in Shakespeare's play Othello. Before that, boys and men played the women's parts! 🎭",
+ "did_you_know": "Polar bears have black skin under their fur! Their fur only looks white because each hair is clear and hollow. 🐻‍❄️"
 }
