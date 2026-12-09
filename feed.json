@@ -1,46 +1,46 @@
 {
  "schema_version": 2,
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "news": [
   {
-   "emoji": "🔭",
+   "emoji": "🌠",
    "tag": "Space",
-   "headline": "NASA's New Telescope Shares Its First Pictures",
-   "body": "NASA's Nancy Grace Roman Space Telescope just showed off its first images, including a star-studded view of the Carina Nebula. Roman can see a slice of sky more than 100 times wider than Hubble, and its biggest new picture holds more than 10 billion pixels!",
-   "source_name": "NASA",
-   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+   "headline": "A Fourth-Grader Finds a Rare Meteor Cluster",
+   "body": "A fourth-grade student in Tokyo spotted something unusual in a recording of a public night-sky livestream: about six meteors streaking together. Scientists call this rare sight a meteor cluster, and the student is expected to be credited as the discoverer in a science paper.",
+   "source_name": "The Asahi Shimbun",
+   "url": "https://www.asahi.com/articles/ASVD11Q6NVD1ULLI005M.html"
   },
   {
-   "emoji": "🐶",
+   "emoji": "🦒",
    "tag": "Animals",
-   "headline": "A Dog Named Billie Knows 70 Toy Names",
-   "body": "Billie, a kelpie and border collie mix in Australia, can find about 70 different toys when someone says their names. Scientists call dogs like Billie \"gifted word learners,\" and only about 70 dogs in the world are known to have this rare skill.",
-   "source_name": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-08/billie-australia-first-gifted-word-learner-dog/107409350"
+   "headline": "Baby Giraffe at the Cincinnati Zoo Is Named Dolly",
+   "body": "The Cincinnati Zoo announced that its newest baby giraffe is named Dolly, in honor of the singer Dolly Parton. Dolly was born on November 16. At a recent checkup she weighed 99 pounds and stood almost six feet tall!",
+   "source_name": "Cincinnati Zoo",
+   "url": "https://cincinnatizoo.org/giraffe-baby-at-the-cincinnati-zoo-has-a-name-dolly/"
   },
   {
-   "emoji": "🐹",
+   "emoji": "🦎",
    "tag": "Animals",
-   "headline": "Surprise! Nine Marmots Found in a New Home",
-   "body": "Researchers on Vancouver Island found a surprise colony of nine Vancouver Island marmots, including five babies, in a spot they thought was empty. The rare animals look plump and healthy, so there may be more hidden colonies out there.",
-   "source_name": "CBC News",
-   "url": "https://www.cbc.ca/news/canada/british-columbia/marmot-vancouver-island-colony-9.7448407"
+   "headline": "Meet Lucy, the Akron Zoo's First Baby Axolotl",
+   "body": "The Akron Zoo is celebrating its first baby axolotl, named Lucy. She has grown enough to join her mom in the public habitat, where visitors can see them swimming together. Axolotls are amphibians from Mexico and are critically endangered in the wild.",
+   "source_name": "Akron Beacon Journal",
+   "url": "https://www.beaconjournal.com/story/news/2026/12/08/akron-zoo-welcomes-baby-axolotl-endangered-species/93143014007/"
   }
  ],
- "fun_fact": "Goats have sideways, rectangle-shaped pupils that help them see almost all the way around! 🐐",
+ "fun_fact": "A group of butterflies is called a kaleidoscope! 🦋",
  "joke": {
-  "q": "Why did the puppy sit in the shade?",
-  "a": "Because it didn't want to be a hot dog! 🐶"
+  "q": "Why do dolphins swim in salt water?",
+  "a": "Because pepper water makes them sneeze! 🐬"
  },
  "riddle": {
-  "q": "What goes up and down but never moves?",
-  "a": "Stairs! 🪜"
+  "q": "What starts with T, ends with T, and has T in it?",
+  "a": "A teapot! 🫖"
  },
  "word_of_the_day": {
-  "word": "panoramic",
-  "meaning": "showing a wide view of everything around",
-  "sentence": "The new space telescope took a panoramic picture full of stars."
+  "word": "twinkle",
+  "meaning": "to shine with a small, quick flash of light",
+  "sentence": "Meteors twinkle and streak across the night sky."
  },
- "this_day_in_history": "On December 8, 1660, a woman acted on a public stage in England for the first time, in Shakespeare's play Othello. Before that, boys and men played the women's parts! 🎭",
- "did_you_know": "Polar bears have black skin under their fur! Their fur only looks white because each hair is clear and hollow. 🐻‍❄️"
+ "this_day_in_history": "On December 9, 1968, inventor Douglas Engelbart showed the world the first computer mouse in San Francisco. He also demonstrated windows, links, and video calls! 🖱️",
+ "did_you_know": "Camels have three eyelids on each eye, which help keep blowing sand out! 🐪"
 }
