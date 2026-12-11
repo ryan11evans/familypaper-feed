@@ -1,46 +1,46 @@
 {
  "schema_version": 2,
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "news": [
   {
-   "emoji": "🐼",
-   "tag": "Animals",
-   "headline": "Leela the Red Panda Debuts at Reid Park Zoo",
-   "body": "Leela, a one-and-a-half-year-old red panda, has moved into her new home at Reid Park Zoo in Tucson, Arizona. Zoo staff say she is active and curious, and she loves climbing on tree trunks. Red pandas have a special 'false thumb' that helps them grip bamboo!",
-   "source_name": "Reid Park Zoo",
-   "url": "https://reidparkzoo.org/reid-park-zoo-welcomes-an-adorable-addition-red-panda-leela-to-pathway-to-asia/"
+   "emoji": "🤖",
+   "tag": "Inventors",
+   "headline": "Student Builds a Robot From Cardboard and Old Parts",
+   "body": "Lokasurya, a 9th grader in Tamil Nadu, India, built a remote-controlled robot out of cardboard boxes, PVC pipes, LED lights and old electronics. His invention won the National Young Scientist Award at a competition in Chennai. It shows that trash can become treasure!",
+   "source_name": "The Better India",
+   "url": "https://thebetterindia.com/technology/tamil-nadu-student-remote-controlled-robot-from-waste-innovation-12880777"
   },
   {
-   "emoji": "🦓",
+   "emoji": "🦌",
    "tag": "Animals",
-   "headline": "Baby Zebra Cosmo Joins the Oklahoma City Zoo",
-   "body": "A baby Plains zebra named Cosmo was born on November 28 at the Oklahoma City Zoo. A group of zebras is called a dazzle, and his arrival makes the herd six. The zoo gives its zebras space-themed names, and no two zebras have the same stripes!",
-   "source_name": "KOKH FOX 25",
-   "url": "https://okcfox.com/news/local/cosmo-joins-the-dazzle-as-okc-zoos-baby-boom-continues-plains-zebras-expedition-africa-mars-nebula-herd"
+   "headline": "Tiny Baby Antelope Born at Kansas City Zoo",
+   "body": "The Kansas City Zoo has a new baby Kirk's dik-dik, a very small antelope from Africa. Baby dik-diks weigh only 1 to 2 pounds when they are born. The calf passed her checkup and is doing well, and she does not have a name yet.",
+   "source_name": "Heartlander News",
+   "url": "https://heartlandernews.com/kansas-city-zoo-welcomes-tiny-antelope-to-its-growing-family/"
   },
   {
-   "emoji": "🎒",
+   "emoji": "🎁",
    "tag": "Kindness",
-   "headline": "Fifth Grader Turns 10,000 Bottles Into Care Kits",
-   "body": "Emery, a 10-year-old in Queensbury, New York, collected 10,000 bottles and cans and returned them for $500. She used the money to make care kits with soap, toothbrushes and other basics for kids in her school district. She said, \"I want to give back to people.\"",
-   "source_name": "Queensbury Union Free School District",
-   "url": "https://hoodline.com/2026/12/queensbury-fifth-grader-turns-10-000-bottle-returns-into-care-kits-for-classmates/"
+   "headline": "Students Make Birthday Boxes for Kids in Shelters",
+   "body": "Students at Wantagh Elementary School in New York spent their Make a Difference Day putting together birthday boxes. Each class picked a theme and filled a box with gifts and decorations for a child living in a shelter. They also wrote cheerful birthday notes on a tribute wall.",
+   "source_name": "Long Island Press",
+   "url": "https://www.longislandpress.com/2026/12/10/wantagh-birthday-boxes/"
   }
  ],
- "fun_fact": "A giraffe's tongue is about 20 inches long and dark purple, which helps protect it from sunburn! 🦒",
+ "fun_fact": "An octopus can squeeze through any hole bigger than its beak, because it has no bones! 🐙",
  "joke": {
-  "q": "What do you call a bear with no teeth?",
-  "a": "A gummy bear! 🐻"
+  "q": "What do you call a sleeping T. rex who loves snacks?",
+  "a": "A snore-asaurus with a lunchbox! 🦖"
  },
  "riddle": {
-  "q": "I have keys but no locks, and space but no room. What am I?",
-  "a": "A keyboard! ⌨️"
+  "q": "The more you take, the more you leave behind. What am I?",
+  "a": "Footsteps! 👣"
  },
  "word_of_the_day": {
-  "word": "generous",
-  "meaning": "happy to give or share with others",
-  "sentence": "The generous girl shared her supplies with her whole class."
+  "word": "invention",
+  "meaning": "a new thing someone makes or thinks up",
+  "sentence": "Her invention turned old boxes into a robot."
  },
- "this_day_in_history": "On December 10, 1901, the very first Nobel Prizes were handed out in Stockholm, Sweden, honoring people for amazing work in science, writing, and peace! 🏅",
- "did_you_know": "Your nose can remember about 50,000 different smells! 👃"
+ "this_day_in_history": "On December 11, 1946, the United Nations created UNICEF, a group that helps kids around the world get food, medicine and school! 🌍",
+ "did_you_know": "Sea stars can regrow a lost arm, and some can even grow a whole new body from one arm! ⭐"
 }
