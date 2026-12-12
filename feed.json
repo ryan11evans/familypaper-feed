@@ -1,46 +1,38 @@
 {
  "schema_version": 2,
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "news": [
   {
-   "emoji": "🤖",
-   "tag": "Inventors",
-   "headline": "Student Builds a Robot From Cardboard and Old Parts",
-   "body": "Lokasurya, a 9th grader in Tamil Nadu, India, built a remote-controlled robot out of cardboard boxes, PVC pipes, LED lights and old electronics. His invention won the National Young Scientist Award at a competition in Chennai. It shows that trash can become treasure!",
-   "source_name": "The Better India",
-   "url": "https://thebetterindia.com/technology/tamil-nadu-student-remote-controlled-robot-from-waste-innovation-12880777"
-  },
-  {
-   "emoji": "🦌",
+   "emoji": "🦏",
    "tag": "Animals",
-   "headline": "Tiny Baby Antelope Born at Kansas City Zoo",
-   "body": "The Kansas City Zoo has a new baby Kirk's dik-dik, a very small antelope from Africa. Baby dik-diks weigh only 1 to 2 pounds when they are born. The calf passed her checkup and is doing well, and she does not have a name yet.",
-   "source_name": "Heartlander News",
-   "url": "https://heartlandernews.com/kansas-city-zoo-welcomes-tiny-antelope-to-its-growing-family/"
+   "headline": "Baby Rhino Named Mavuno Born at Arizona Zoo",
+   "body": "Wildlife World Zoo in Arizona announced a new southern white rhino calf, born November 25, the day before Thanksgiving. He is named Mavuno, which means harvest in Swahili. He is the zoo's second rhino calf in three years, and the zoo's breeding program helps keep rhinos healthy for the future.",
+   "source_name": "AZFamily",
+   "url": "https://www.azfamily.com/2026/12/11/wildlife-world-zoo-welcomes-baby-white-rhinoceros-mavuno/"
   },
   {
-   "emoji": "🎁",
-   "tag": "Kindness",
-   "headline": "Students Make Birthday Boxes for Kids in Shelters",
-   "body": "Students at Wantagh Elementary School in New York spent their Make a Difference Day putting together birthday boxes. Each class picked a theme and filled a box with gifts and decorations for a child living in a shelter. They also wrote cheerful birthday notes on a tribute wall.",
-   "source_name": "Long Island Press",
-   "url": "https://www.longislandpress.com/2026/12/10/wantagh-birthday-boxes/"
+   "emoji": "🚀",
+   "tag": "Space",
+   "headline": "Students Watch NASA Rocket Launch in New Mexico",
+   "body": "More than 300 students watched a NASA research rocket blast off from White Sands Missile Range on Friday. The rocket carried a telescope to study the Sun and check the accuracy of a telescope already in space. Scientists use this to understand and predict space weather. The students learned how classroom science connects to flying rockets.",
+   "source_name": "KFOX14",
+   "url": "https://kfoxtv.com/news/local/nasa-research-rocket-launch-at-white-sands-draws-300-plus-students-to-science"
   }
  ],
- "fun_fact": "An octopus can squeeze through any hole bigger than its beak, because it has no bones! 🐙",
+ "fun_fact": "A group of flamingos is called a flamboyance, and their pink color comes from the tiny shrimp and algae they eat! 🦩",
  "joke": {
-  "q": "What do you call a sleeping T. rex who loves snacks?",
-  "a": "A snore-asaurus with a lunchbox! 🦖"
+  "q": "Why did the cookie go to the doctor?",
+  "a": "Because it felt crummy! 🍪"
  },
  "riddle": {
-  "q": "The more you take, the more you leave behind. What am I?",
-  "a": "Footsteps! 👣"
+  "q": "What gets wetter the more it dries?",
+  "a": "A towel! 🧺"
  },
  "word_of_the_day": {
-  "word": "invention",
-  "meaning": "a new thing someone makes or thinks up",
-  "sentence": "Her invention turned old boxes into a robot."
+  "word": "harvest",
+  "meaning": "the time when ripe crops are gathered, or the crops gathered",
+  "sentence": "The farmers sang while they picked the harvest of apples."
  },
- "this_day_in_history": "On December 11, 1946, the United Nations created UNICEF, a group that helps kids around the world get food, medicine and school! 🌍",
- "did_you_know": "Sea stars can regrow a lost arm, and some can even grow a whole new body from one arm! ⭐"
+ "this_day_in_history": "On December 12, 1901, Guglielmo Marconi received the first radio signal sent across the Atlantic Ocean, starting a new way to share messages far away! 📻",
+ "did_you_know": "A snail can sleep for up to three years if the weather is too dry! 🐌"
 }
