@@ -1,38 +1,38 @@
 {
  "schema_version": 2,
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "news": [
   {
-   "emoji": "🦏",
-   "tag": "Animals",
-   "headline": "Baby Rhino Named Mavuno Born at Arizona Zoo",
-   "body": "Wildlife World Zoo in Arizona announced a new southern white rhino calf, born November 25, the day before Thanksgiving. He is named Mavuno, which means harvest in Swahili. He is the zoo's second rhino calf in three years, and the zoo's breeding program helps keep rhinos healthy for the future.",
-   "source_name": "AZFamily",
-   "url": "https://www.azfamily.com/2026/12/11/wildlife-world-zoo-welcomes-baby-white-rhinoceros-mavuno/"
+   "emoji": "🔭",
+   "tag": "Space",
+   "headline": "NASA's Roman Telescope Parks a Million Miles Away",
+   "body": "NASA's Nancy Grace Roman Space Telescope reached its new home in space on December 8. A tiny 6-second engine burn gave it the last little nudge, using less than a quarter gallon of fuel. It now circles a steady spot called L2, a million miles from Earth, where it can look at the sky without Earth getting in the way.",
+   "source_name": "NASA Science",
+   "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
   },
   {
-   "emoji": "🚀",
-   "tag": "Space",
-   "headline": "Students Watch NASA Rocket Launch in New Mexico",
-   "body": "More than 300 students watched a NASA research rocket blast off from White Sands Missile Range on Friday. The rocket carried a telescope to study the Sun and check the accuracy of a telescope already in space. Scientists use this to understand and predict space weather. The students learned how classroom science connects to flying rockets.",
-   "source_name": "KFOX14",
-   "url": "https://kfoxtv.com/news/local/nasa-research-rocket-launch-at-white-sands-draws-300-plus-students-to-science"
+   "emoji": "🔬",
+   "tag": "Science",
+   "headline": "400 Students Show Off Science Fair Projects",
+   "body": "More than 400 third, fourth and fifth graders in Socorro, Texas, shared science projects about tornadoes, plant growth, water filters and more. One fourth grader tested whether kids or grown-ups were better at telling hamburger brands apart by taste and smell. The kids ages 9 to 11 won that round!",
+   "source_name": "Socorro ISD",
+   "url": "https://www.sisd.net/o/ernestoserna/article/3650761/"
   }
  ],
- "fun_fact": "Baby kangaroos are called joeys and are smaller than a jellybean at birth! 🦘",
+ "fun_fact": "Sharks are older than trees! Sharks have lived on Earth for about 450 million years. 🦈",
  "joke": {
-  "q": "Why did the cookie go to the doctor?",
-  "a": "Because it felt crummy! 🍪"
+  "q": "Why did the math book look sad?",
+  "a": "Because it had too many problems! 📘"
  },
  "riddle": {
-  "q": "What gets wetter the more it dries?",
-  "a": "A towel! 🧺"
+  "q": "What has one eye but cannot see?",
+  "a": "A needle! 🪡"
  },
  "word_of_the_day": {
-  "word": "calendar",
-  "meaning": "a chart that shows the days, weeks and months of the year",
-  "sentence": "We counted the days on the calendar until the school break."
+  "word": "resilient",
+  "meaning": "able to bounce back after something hard",
+  "sentence": "The resilient little seedling grew back after the storm."
  },
- "this_day_in_history": "On December 12, 1901, Guglielmo Marconi received the first radio signal sent across the Atlantic Ocean, starting a new way to share messages far away! 📻",
- "did_you_know": "Tiny tardigrades, also called water bears, can survive in outer space! 🔬"
+ "this_day_in_history": "On December 13, 1577, Sir Francis Drake set sail from England on a voyage that took him all the way around the world! ⛵",
+ "did_you_know": "Sound travels about four times faster through water than through air! 🌊"
 }
