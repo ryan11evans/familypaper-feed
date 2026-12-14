@@ -1,38 +1,38 @@
 {
  "schema_version": 2,
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "news": [
   {
-   "emoji": "🔭",
+   "emoji": "☄️",
    "tag": "Space",
-   "headline": "NASA's Roman Telescope Parks a Million Miles Away",
-   "body": "NASA's Nancy Grace Roman Space Telescope reached its new home in space on December 8. A tiny 6-second engine burn gave it the last little nudge, using less than a quarter gallon of fuel. It now circles a steady spot called L2, a million miles from Earth, where it can look at the sky without Earth getting in the way.",
+   "headline": "Space Rock Holds Ingredients Life Uses",
+   "body": "Scientists studying dust from asteroid Bennu, brought to Earth by NASA's OSIRIS-REx spacecraft, found special phosphorus building blocks that living things use to store energy. This doesn't mean life was on Bennu. It shows that important ingredients can form naturally in space!",
    "source_name": "NASA Science",
-   "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
+   "url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/"
   },
   {
-   "emoji": "🔬",
-   "tag": "Science",
-   "headline": "400 Students Show Off Science Fair Projects",
-   "body": "More than 400 third, fourth and fifth graders in Socorro, Texas, shared science projects about tornadoes, plant growth, water filters and more. One fourth grader tested whether kids or grown-ups were better at telling hamburger brands apart by taste and smell. The kids ages 9 to 11 won that round!",
-   "source_name": "Socorro ISD",
-   "url": "https://www.sisd.net/o/ernestoserna/article/3650761/"
+   "emoji": "🦖",
+   "tag": "Dinosaurs",
+   "headline": "Tiny Crocodile Cousin Found in Idaho",
+   "body": "Fossil hunters named a new animal, Florencechampsa bobsimoni, that lived about 100 million years ago in what is now Idaho. It was about 3 feet long and hunted on land, not in water. Its family was only known from Asia before, so this find is a first for North America!",
+   "source_name": "Sci.News",
+   "url": "https://www.sci.news/paleontology/cretaceous-idaho-crocodyliforms-15257.html"
   }
  ],
- "fun_fact": "Sharks are older than trees! Sharks have lived on Earth for about 450 million years. 🦈",
+ "fun_fact": "Snails can sleep for up to three years when the weather is too dry! 🐌",
  "joke": {
-  "q": "Why did the bicycle fall over?",
-  "a": "Because it was two tired! 🚲"
+  "q": "What do you call a sleeping dinosaur?",
+  "a": "A dino-snore! 🦕"
  },
  "riddle": {
-  "q": "What gets bigger the more you take away from it?",
-  "a": "A hole! 🕳️"
+  "q": "What has keys but can't open any doors?",
+  "a": "A piano! 🎹"
  },
  "word_of_the_day": {
-  "word": "resilient",
-  "meaning": "able to bounce back after something hard",
-  "sentence": "The resilient little seedling grew back after the storm."
+  "word": "adventurous",
+  "meaning": "happy to try new and exciting things",
+  "sentence": "The adventurous explorer sailed toward the icy South Pole."
  },
- "this_day_in_history": "On December 13, 1577, Sir Francis Drake set sail from England on a voyage that took him all the way around the world! ⛵",
- "did_you_know": "Sound travels about four times faster through water than through air! 🌊"
+ "this_day_in_history": "On December 14, 1911, explorer Roald Amundsen and his team became the first people to reach the South Pole! 🐧",
+ "did_you_know": "Cats have a third eyelid that helps keep their eyes moist! 🐱"
 }
