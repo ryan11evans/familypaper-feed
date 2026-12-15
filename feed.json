@@ -1,38 +1,38 @@
 {
  "schema_version": 2,
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "news": [
   {
-   "emoji": "☄️",
-   "tag": "Space",
-   "headline": "Space Rock Holds Ingredients Life Uses",
-   "body": "Scientists studying dust from asteroid Bennu, brought to Earth by NASA's OSIRIS-REx spacecraft, found special phosphorus building blocks that living things use to store energy. This doesn't mean life was on Bennu. It shows that important ingredients can form naturally in space!",
-   "source_name": "NASA Science",
-   "url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/"
+   "emoji": "🐒",
+   "tag": "Animals",
+   "headline": "Rare Baby Silvery Gibbon Born at UK Zoo",
+   "body": "Twycross Zoo in England announced the birth of a baby silvery gibbon, the first at the zoo. Fewer than 2,500 of these endangered apes live in the wild. The baby is born pink, clings to mom's chest, and will grow its silvery fur in the first two weeks!",
+   "source_name": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c3dx10d9y05eo"
   },
   {
-   "emoji": "🦖",
-   "tag": "Dinosaurs",
-   "headline": "Tiny Crocodile Cousin Found in Idaho",
-   "body": "Fossil hunters named a new animal, Florencechampsa bobsimoni, that lived about 100 million years ago in what is now Idaho. It was about 3 feet long and hunted on land, not in water. Its family was only known from Asia before, so this find is a first for North America!",
-   "source_name": "Sci.News",
-   "url": "https://www.sci.news/paleontology/cretaceous-idaho-crocodyliforms-15257.html"
+   "emoji": "🐱",
+   "tag": "Nature",
+   "headline": "New Wild Cat Species Found After 100 Years",
+   "body": "Scientists in Bolivia named a new kind of small spotted wild cat, Leopardus tilcayo. A man first found it as a kitten on a road and thought it was a pet cat! DNA tests showed it was a new species, the first new cat species found in over a century.",
+   "source_name": "New Scientist",
+   "url": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/"
   }
  ],
- "fun_fact": "Snails can sleep for up to three years when the weather is too dry! 🐌",
+ "fun_fact": "A fluffy cloud can weigh as much as a hundred elephants! ☁️",
  "joke": {
-  "q": "What do you call a sleeping dinosaur?",
-  "a": "A dino-snore! 🦕"
+  "q": "What do you call a bear with no teeth?",
+  "a": "A gummy bear! 🐻"
  },
  "riddle": {
-  "q": "What has a thumb and four fingers but is not alive?",
-  "a": "A glove! 🧤"
+  "q": "What runs but never walks?",
+  "a": "A river! 🏞️"
  },
  "word_of_the_day": {
-  "word": "adventurous",
-  "meaning": "happy to try new and exciting things",
-  "sentence": "The adventurous explorer sailed toward the icy South Pole."
+  "word": "fragile",
+  "meaning": "easily broken or hurt, so it needs gentle care",
+  "sentence": "A newborn gibbon is small and fragile, so its mother holds it close."
  },
- "this_day_in_history": "On December 14, 1911, explorer Roald Amundsen and his team became the first people to reach the South Pole! 🐧",
- "did_you_know": "Cats have a third eyelid that helps keep their eyes moist! 🐱"
+ "this_day_in_history": "On December 15, 1970, the Venera 7 spacecraft landed on Venus, the first time a probe sent signals back from the surface of another planet! 🚀",
+ "did_you_know": "Gibbons are known as the singers of the jungle, and their calls can be heard over a mile away! 🎶"
 }
