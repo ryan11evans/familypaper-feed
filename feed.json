@@ -1,38 +1,46 @@
 {
  "schema_version": 2,
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "news": [
   {
    "emoji": "🐒",
    "tag": "Animals",
-   "headline": "Rare Baby Silvery Gibbon Born at UK Zoo",
-   "body": "Twycross Zoo in England announced the birth of a baby silvery gibbon, the first at the zoo. Fewer than 2,500 of these endangered apes live in the wild. The baby is born pink, clings to mom's chest, and will grow its silvery fur in the first two weeks!",
-   "source_name": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c3dx10d9y05eo"
+   "headline": "Critically Endangered Lemur Welcomes First Baby",
+   "body": "Bristol Zoo Project in England announced the birth of a baby Alaotran gentle lemur, the first for its mom, Asara. These rare lemurs live in the marshes around Lake Alaotra in Madagascar. The little one is already showing off its climbing skills, and the public can help pick its name!",
+   "source_name": "Parade",
+   "url": "https://parade.com/news/critically-endangered-lemur-first-baby-bristol-zoo"
   },
   {
-   "emoji": "🐱",
-   "tag": "Nature",
-   "headline": "New Wild Cat Species Found After 100 Years",
-   "body": "Scientists in Bolivia named a new kind of small spotted wild cat, Leopardus tilcayo. A man first found it as a kitten on a road and thought it was a pet cat! DNA tests showed it was a new species, the first new cat species found in over a century.",
-   "source_name": "New Scientist",
-   "url": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/"
+   "emoji": "😂",
+   "tag": "Wildlife",
+   "headline": "Squirrel's Surprise Jump Wins Funny Wildlife Photo Award",
+   "body": "Photographer Kevin Lohman won the 2026 Comedy Wildlife Photography Awards with a picture of a squirrel leaping onto a young great horned owl and knocking it off its perch. He had been watching the young owls at a local park when the squirrel suddenly jumped into the frame! The contest uses funny animal photos to help support wildlife conservation.",
+   "source_name": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/244772-2/"
+  },
+  {
+   "emoji": "☀️",
+   "tag": "Space",
+   "headline": "NASA Probe Maps New Shapes at the Solar System's Edge",
+   "body": "NASA's IMAP spacecraft is charting the heliosphere, the giant bubble made by the Sun's wind that surrounds our solar system. Its first results revealed new features, including a wispy one called the \"filament,\" and showed the bubble's edges are scalloped and change over time. IMAP works from a spot about a million miles from Earth, toward the Sun.",
+   "source_name": "NASA",
+   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
   }
  ],
- "fun_fact": "A fluffy cloud can weigh as much as a hundred elephants! ☁️",
+ "fun_fact": "Elephants are the only mammals that can't jump! 🐘",
  "joke": {
-  "q": "What do you call a bear with no teeth?",
-  "a": "A gummy bear! 🐻"
+  "q": "Why do owls hum?",
+  "a": "Because they don't know the words! 🦉"
  },
  "riddle": {
-  "q": "What runs but never walks?",
-  "a": "A river! 🏞️"
+  "q": "What is always coming but never arrives?",
+  "a": "Tomorrow! 📅"
  },
  "word_of_the_day": {
-  "word": "fragile",
-  "meaning": "easily broken or hurt, so it needs gentle care",
-  "sentence": "A newborn gibbon is small and fragile, so its mother holds it close."
+  "word": "curious",
+  "meaning": "eager to learn or find out about something",
+  "sentence": "The curious photographer watched the young owls every day."
  },
- "this_day_in_history": "On December 15, 1970, the Venera 7 spacecraft landed on Venus, the first time a probe sent signals back from the surface of another planet! 🚀",
- "did_you_know": "Gibbons are known as the singers of the jungle, and their calls can be heard over a mile away! 🎶"
+ "this_day_in_history": "On December 16, 1770, the famous composer Ludwig van Beethoven was born in Bonn, Germany. He grew up to write nine symphonies and lots of other beautiful music! 🎵",
+ "did_you_know": "Unlike most lemurs, which live in forests, Alaotran gentle lemurs live in marshes and wetlands! 🌿"
 }
