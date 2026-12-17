@@ -1,46 +1,46 @@
 {
  "schema_version": 2,
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "news": [
   {
-   "emoji": "🐒",
-   "tag": "Animals",
-   "headline": "Critically Endangered Lemur Welcomes First Baby",
-   "body": "Bristol Zoo Project in England announced the birth of a baby Alaotran gentle lemur, the first for its mom, Asara. These rare lemurs live in the marshes around Lake Alaotra in Madagascar. The little one is already showing off its climbing skills, and the public can help pick its name!",
-   "source_name": "Parade",
-   "url": "https://parade.com/news/critically-endangered-lemur-first-baby-bristol-zoo"
+   "emoji": "🎄",
+   "tag": "Science",
+   "headline": "Scientists Make the World's Tiniest Christmas Tree",
+   "body": "Scientists in Portugal, Switzerland and Germany built a Christmas tree so small it can only be seen with a special microscope. The tree, named Christmascene, is a single molecule about 50,000 times thinner than a human hair! Using physics, the team even made it look as if it were covered in twinkling lights.",
+   "source_name": "BBC Newsround",
+   "url": "https://www.bbc.co.uk/newsround/articles/cw8dv3l5jqqmo"
   },
   {
-   "emoji": "😂",
-   "tag": "Wildlife",
-   "headline": "Squirrel's Surprise Jump Wins Funny Wildlife Photo Award",
-   "body": "Photographer Kevin Lohman won the 2026 Comedy Wildlife Photography Awards with a picture of a squirrel leaping onto a young great horned owl and knocking it off its perch. He had been watching the young owls at a local park when the squirrel suddenly jumped into the frame! The contest uses funny animal photos to help support wildlife conservation.",
-   "source_name": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/244772-2/"
+   "emoji": "🐚",
+   "tag": "Ocean",
+   "headline": "Deep-Sea Snails Are Picky About Their Shell Decorations",
+   "body": "Carrier snails live deep in the sea and spend up to 10 hours sticking shells, rocks or coral onto their own shells for good. A new study found they don't just grab whatever is nearby. One Caribbean species mostly picked hinged shells like scallops and clams, even when small rocks were much easier to find!",
+   "source_name": "BBC Newsround",
+   "url": "https://www.bbc.com/newsround/articles/cm3egqjd7epqo"
   },
   {
-   "emoji": "☀️",
-   "tag": "Space",
-   "headline": "NASA Probe Maps New Shapes at the Solar System's Edge",
-   "body": "NASA's IMAP spacecraft is charting the heliosphere, the giant bubble made by the Sun's wind that surrounds our solar system. Its first results revealed new features, including a wispy one called the \"filament,\" and showed the bubble's edges are scalloped and change over time. IMAP works from a spot about a million miles from Earth, toward the Sun.",
-   "source_name": "NASA",
-   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+   "emoji": "💪",
+   "tag": "Records",
+   "headline": "98-Year-Old Sets New Press-Up World Record",
+   "body": "Bill, a 98-year-old from Suffolk in England, became the oldest man to do 25 press-ups in a row, and Guinness World Records approved it! He does 40 press-ups every day, 20 in the morning and 20 at night. Bill joked that he will have to break his own record next year, when he turns 99.",
+   "source_name": "BBC Newsround",
+   "url": "https://www.bbc.co.uk/newsround/articles/cqzjrx3l729vo"
   }
  ],
- "fun_fact": "Elephants are the only mammals that can't jump! 🐘",
+ "fun_fact": "Reindeer are the only kind of deer in which both males and females grow antlers! 🦌",
  "joke": {
-  "q": "Why do owls hum?",
-  "a": "Because they don't know the words! 🦉"
+  "q": "Why are fish so smart?",
+  "a": "Because they live in schools! 🐟"
  },
  "riddle": {
-  "q": "What is always coming but never arrives?",
-  "a": "Tomorrow! 📅"
+  "q": "What runs all around a yard but never moves?",
+  "a": "A fence! 🏡"
  },
  "word_of_the_day": {
-  "word": "curious",
-  "meaning": "eager to learn or find out about something",
-  "sentence": "The curious photographer watched the young owls every day."
+  "word": "inventive",
+  "meaning": "good at thinking up new and clever ideas",
+  "sentence": "The inventive scientists turned a Christmas card drawing into a real, tiny molecule."
  },
- "this_day_in_history": "On December 16, 1770, the famous composer Ludwig van Beethoven was born in Bonn, Germany. He grew up to write nine symphonies and lots of other beautiful music! 🎵",
- "did_you_know": "Unlike most lemurs, which live in forests, Alaotran gentle lemurs live in marshes and wetlands! 🌿"
+ "this_day_in_history": "On December 17, 1903, brothers Orville and Wilbur Wright made the first powered airplane flight near Kitty Hawk, North Carolina. That first flight lasted just 12 seconds! ✈️",
+ "did_you_know": "Every snowflake has six sides, and no two snowflakes are exactly alike! ❄️"
 }
