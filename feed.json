@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "news": [
     {
-      "emoji": "🐭",
+      "emoji": "🫏",
       "tag": "Animals",
-      "headline": "Tiny New Shrew Found in Colorado Mountains",
-      "body": "Scientists discovered a brand-new kind of shrew in Colorado's San Juan Mountains. It is the first new land mammal found in the United States from newly collected animals in more than 80 years! The Miipʉvʉchi shrew is about 3 inches long and weighs less than a nickel, and its name comes from the Ute word for \"tiny.\"",
-      "source_name": "Phys.org",
-      "url": "https://phys.org/news/2026-12-mammal-decades-colorado-mountains.html"
-    },
-    {
-      "emoji": "🐑",
-      "tag": "Science",
-      "headline": "Sheep Learn to Follow a Drone to Their Food",
-      "body": "Researchers at Swansea University in Wales trained a flock of 20 sheep to link a small drone with a tasty snack. The sheep learned to follow the drone to the right feeding station, even when there were two spots to choose from! Scientists say drones might one day gently guide animals toward food.",
-      "source_name": "Swansea University",
-      "url": "https://www.swansea.ac.uk/press-office/news-events/news/2026/12/sheep-learn-to-follow-drones-to-food-swansea-university-study-finds.php"
-    },
-    {
-      "emoji": "🐾",
-      "tag": "Nature",
-      "headline": "Tiny Footprints Reveal New Hazel Dormice Homes in Wales",
-      "body": "Conservationists found hazel dormice at three new places on the Gower Peninsula in south-west Wales, thanks to their tiny footprints. Volunteers set short tunnels with ink pads on tree branches and checked them for months. These shy woodland animals snooze during the day and hibernate for about half the year!",
+      "headline": "Donkey in Wales Gives Birth to Rare Twins",
+      "body": "A donkey named Annabel in Wales had a \"Christmas miracle\" and gave birth to twin foals named Holly and Ivy. Donkey twins are extremely rare, but the owner says the mom and both babies are doing brilliantly! The babies were only about two hours old and already drinking milk.",
       "source_name": "BBC Newsround",
-      "url": "https://www.bbc.co.uk/newsround/articles/cw4gnye1e19ko"
+      "url": "https://www.bbc.co.uk/newsround/articles/cqm2lde930mwo"
+    },
+    {
+      "emoji": "🦫",
+      "tag": "Animals",
+      "headline": "Four Baby Beavers Need Names at Cornwall Sanctuary",
+      "body": "Four baby beavers, two girls and two boys, have settled into a new home at the Cornish Seal Sanctuary after a 540-mile journey. They are the youngest beavers the sanctuary has ever cared for, and each is about the size of a small house cat. The sanctuary is asking people to help pick names, and one day the kits will be returned to the wild!",
+      "source_name": "BBC Newsround",
+      "url": "https://www.bbc.co.uk/newsround/articles/cm0l334e7jl8o"
+    },
+    {
+      "emoji": "✨",
+      "tag": "Space",
+      "headline": "Webb Telescope May Have Spotted Some of the First Stars",
+      "body": "NASA's James Webb Space Telescope may have given scientists their first look at some of the earliest stars ever formed. These \"pristine\" stars were made of only hydrogen and helium, and until now they were known only from ideas and computer models. Scientists studied a faraway object called Hebe, which existed just 440 million years after the big bang!",
+      "source_name": "NASA",
+      "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"
     }
   ],
-  "fun_fact": "Ostriches are the biggest birds in the world, and they can run faster than 40 miles per hour! 🐦",
+  "fun_fact": "A male seahorse is the one that carries the babies! The mom puts her eggs in a pouch on his belly, and he carries them until they are born. 🐴",
   "joke": {
-    "q": "Why did the gingerbread man go to the doctor?",
-    "a": "Because he was feeling crummy! 🍪"
+    "q": "Why did the star go to school?",
+    "a": "To get a little brighter! ⭐"
   },
   "riddle": {
-    "q": "What is so delicate that saying its name breaks it?",
-    "a": "Silence! 🤫"
+    "q": "What has ears but cannot hear?",
+    "a": "A corn plant, which grows ears of corn! 🌽"
   },
   "word_of_the_day": {
-    "word": "elusive",
-    "meaning": "hard to find, catch, or pin down",
-    "sentence": "The elusive shrew hid so well that scientists have found only nine of them."
+    "word": "ancient",
+    "meaning": "very, very old; from a long, long time ago",
+    "sentence": "The Webb telescope may have spotted some of the most ancient stars in the universe."
   },
-  "this_day_in_history": "On December 18, 1892, the ballet The Nutcracker premiered in St. Petersburg, Russia. It later became a favorite holiday show around the world! 🩰",
-  "did_you_know": "Some kinds of bamboo can grow more than 3 feet in a single day, faster than almost any other plant! 🎋"
+  "this_day_in_history": "On December 19, 1843, Charles Dickens published \"A Christmas Carol,\" the story of Ebenezer Scrooge that is still a holiday favorite today! 📖",
+  "did_you_know": "The winter solstice is the shortest day of the year in the Northern Hemisphere, and this year it falls on December 21! ❄️"
 }
