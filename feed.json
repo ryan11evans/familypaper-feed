@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "news": [
     {
-      "emoji": "🫏",
+      "emoji": "🦒",
       "tag": "Animals",
-      "headline": "Donkey in Wales Gives Birth to Rare Twins",
-      "body": "A donkey named Annabel in Wales had a \"Christmas miracle\" and gave birth to twin foals named Holly and Ivy. Donkey twins are extremely rare, but the owner says the mom and both babies are doing brilliantly! The babies were only about two hours old and already drinking milk.",
-      "source_name": "BBC Newsround",
-      "url": "https://www.bbc.co.uk/newsround/articles/cqm2lde930mwo"
+      "headline": "ZooTampa Welcomes Its First Baby Masai Giraffe",
+      "body": "ZooTampa in Florida is celebrating its very first Masai giraffe calf, a baby boy born on December 14. He weighed 128 pounds and stood 6 feet 1 inch tall, taller than many grown-ups! He stood up and took his first steps about 90 minutes after he was born, and now he and his mom, Lilleeanne, are bonding behind the scenes.",
+      "source_name": "WFTV",
+      "url": "https://www.wftv.com/news/local/zootampa-celebrates-birth-its-first-masai-giraffe-calf/NWMV26GFMREMZBCY4DO2DDJ7DE/"
     },
     {
-      "emoji": "🦫",
+      "emoji": "🐒",
       "tag": "Animals",
-      "headline": "Four Baby Beavers Need Names at Cornwall Sanctuary",
-      "body": "Four baby beavers, two girls and two boys, have settled into a new home at the Cornish Seal Sanctuary after a 540-mile journey. They are the youngest beavers the sanctuary has ever cared for, and each is about the size of a small house cat. The sanctuary is asking people to help pick names, and one day the kits will be returned to the wild!",
-      "source_name": "BBC Newsround",
-      "url": "https://www.bbc.co.uk/newsround/articles/cm0l334e7jl8o"
+      "headline": "Two Baby Monkeys Born Just Two Days Apart at Prague Zoo",
+      "body": "At Prague Zoo, two sister colobus monkeys each had a baby just 48 hours apart. Lebamba had her baby first, and her sister Nyianga kept trying to hold it, until Nyianga had a baby of her own two days later! Now each mom is caring for her own little one, and both babies are nursing and look strong.",
+      "source_name": "Discover Magazine",
+      "url": "https://www.discovermagazine.com/two-baby-colobus-monkeys-were-born-just-48-hours-apart-at-the-prague-zoo-and-it-could-help-them-survive-50140"
     },
     {
-      "emoji": "✨",
-      "tag": "Space",
-      "headline": "Webb Telescope May Have Spotted Some of the First Stars",
-      "body": "NASA's James Webb Space Telescope may have given scientists their first look at some of the earliest stars ever formed. These \"pristine\" stars were made of only hydrogen and helium, and until now they were known only from ideas and computer models. Scientists studied a faraway object called Hebe, which existed just 440 million years after the big bang!",
-      "source_name": "NASA",
-      "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"
+      "emoji": "🐸",
+      "tag": "Science",
+      "headline": "Australian Frog Has a Hidden Color-Changing Superpower",
+      "body": "Scientists discovered that Australia's green and golden bell frog has skin that seems to change color depending on the angle it is seen from. This shimmering effect is called iridescence, and it is more common in birds, butterflies and beetles than in frogs. Two people looking at the same frog from different spots can even see different colors!",
+      "source_name": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
     }
   ],
-  "fun_fact": "A male seahorse is the one that carries the babies! The mom puts her eggs in a pouch on his belly, and he carries them until they are born. 🐴",
+  "fun_fact": "Koalas have fingerprints that look amazingly similar to human fingerprints! U0001F428",
   "joke": {
-    "q": "Why did the star go to school?",
-    "a": "To get a little brighter! ⭐"
+    "q": "What do monkeys like to eat for a snack?",
+    "a": "Chipmunks... just kidding, bananas! 🍌"
   },
   "riddle": {
-    "q": "What has ears but cannot hear?",
-    "a": "A corn plant, which grows ears of corn! 🌽"
+    "q": "I am black when bought, red when used, and gray when thrown away. What am I?",
+    "a": "Charcoal, like the kind used for a campfire or a barbecue! 🔥"
   },
   "word_of_the_day": {
-    "word": "ancient",
-    "meaning": "very, very old; from a long, long time ago",
-    "sentence": "The Webb telescope may have spotted some of the most ancient stars in the universe."
+    "word": "iridescent",
+    "meaning": "showing shimmering colors that seem to change from different angles",
+    "sentence": "The bell frog's skin is iridescent, so it can look a different color from each side."
   },
-  "this_day_in_history": "On December 19, 1843, Charles Dickens published \"A Christmas Carol,\" the story of Ebenezer Scrooge that is still a holiday favorite today! 📖",
-  "did_you_know": "The winter solstice is the shortest day of the year in the Northern Hemisphere, and this year it falls on December 21! ❄️"
+  "this_day_in_history": "On December 20, 1803, the United States finished the Louisiana Purchase, buying a huge area of land from France that nearly doubled the size of the country! 🗺️",
+  "did_you_know": "A pineapple is not just one fruit. It is made of many small fruits that grow together and join into one big fruit! U0001F34D"
 }
