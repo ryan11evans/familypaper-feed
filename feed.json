@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "news": [
     {
-      "emoji": "🦒",
+      "emoji": "🐱",
       "tag": "Animals",
-      "headline": "ZooTampa Welcomes Its First Baby Masai Giraffe",
-      "body": "ZooTampa in Florida is celebrating its very first Masai giraffe calf, a baby boy born on December 14. He weighed 128 pounds and stood 6 feet 1 inch tall, taller than many grown-ups! He stood up and took his first steps about 90 minutes after he was born, and now he and his mom, Lilleeanne, are bonding behind the scenes.",
-      "source_name": "WFTV",
-      "url": "https://www.wftv.com/news/local/zootampa-celebrates-birth-its-first-masai-giraffe-calf/NWMV26GFMREMZBCY4DO2DDJ7DE/"
+      "headline": "Donut the Cat Sets a World Record for the Loudest Miaow",
+      "body": "Donut, a fluffy four-year-old Siberian cat from Nottingham, England, has been crowned the world's loudest miaowing pet cat by Guinness World Records. His biggest miaow reached 82.7 decibels, about as loud as a vacuum cleaner! Donut is deaf, but he still knows how to make himself heard, and he also holds a record for the most Instagram followers of any deaf cat, with 1.1 million fans.",
+      "source_name": "BBC Newsround",
+      "url": "https://www.bbc.co.uk/newsround/articles/c5y4j4p4wy8yo"
     },
     {
-      "emoji": "🐒",
-      "tag": "Animals",
-      "headline": "Two Baby Monkeys Born Just Two Days Apart at Prague Zoo",
-      "body": "At Prague Zoo, two sister colobus monkeys each had a baby just 48 hours apart. Lebamba had her baby first, and her sister Nyianga kept trying to hold it, until Nyianga had a baby of her own two days later! Now each mom is caring for her own little one, and both babies are nursing and look strong.",
-      "source_name": "Discover Magazine",
-      "url": "https://www.discovermagazine.com/two-baby-colobus-monkeys-were-born-just-48-hours-apart-at-the-prague-zoo-and-it-could-help-them-survive-50140"
+      "emoji": "🎄",
+      "tag": "Space",
+      "headline": "NASA Finds a Reindeer, a Snow Angel and a Christmas Tree in Space",
+      "body": "NASA shared festive pictures from its Chandra X-ray Observatory and other telescopes showing star-forming clouds that look like holiday sights. One cloud looks like a snow angel with two glowing wings, another looks like a red-nosed reindeer, and the Christmas Tree Nebula looks like a blue spruce. The shapes appear because young stars light up the gas and dust around them.",
+      "source_name": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/"
     },
     {
-      "emoji": "🐸",
-      "tag": "Science",
-      "headline": "Australian Frog Has a Hidden Color-Changing Superpower",
-      "body": "Scientists discovered that Australia's green and golden bell frog has skin that seems to change color depending on the angle it is seen from. This shimmering effect is called iridescence, and it is more common in birds, butterflies and beetles than in frogs. Two people looking at the same frog from different spots can even see different colors!",
-      "source_name": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
+      "emoji": "🐊",
+      "tag": "Animals",
+      "headline": "Big Crocodiles Return to Colombia's Orinoco River",
+      "body": "Colombia released 19 adult Orinoco crocodiles, each weighing more than 550 pounds, back into the Orinoco River. It was the first time such large, grown-up crocodiles were returned to the river, giving this critically endangered reptile a better chance to thrive in the wild. The crocodiles help keep rivers and wetlands healthy, and officials say many more releases are coming.",
+      "source_name": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/"
     }
   ],
-  "fun_fact": "Koalas have fingerprints that look amazingly similar to human fingerprints! U0001F428",
+  "fun_fact": "The Moon has moonquakes! Some of them can shake for more than 10 minutes, much longer than most earthquakes on Earth. 🌙",
   "joke": {
-    "q": "What do monkeys like to eat for a snack?",
-    "a": "Chipmunks... just kidding, bananas! 🍌"
+    "q": "What do you call a snowman with a six-pack?",
+    "a": "An abdominal snowman! ⛄"
   },
   "riddle": {
-    "q": "I am black when bought, red when used, and gray when thrown away. What am I?",
-    "a": "Charcoal, like the kind used for a campfire or a barbecue! 🔥"
+    "q": "What can travel all around the world while staying in one corner?",
+    "a": "A stamp! ✉️"
   },
   "word_of_the_day": {
-    "word": "iridescent",
-    "meaning": "showing shimmering colors that seem to change from different angles",
-    "sentence": "The bell frog's skin is iridescent, so it can look a different color from each side."
+    "word": "festive",
+    "meaning": "happy and cheerful, like a celebration or holiday",
+    "sentence": "NASA shared festive pictures of space clouds shaped like holiday decorations."
   },
-  "this_day_in_history": "On December 20, 1803, the United States finished the Louisiana Purchase, buying a huge area of land from France that nearly doubled the size of the country! 🗺️",
-  "did_you_know": "A pineapple is not just one fruit. It is made of many small fruits that grow together and join into one big fruit! U0001F34D"
+  "this_day_in_history": "On December 21, 1968, Apollo 8 launched from Florida, carrying the first astronauts to travel all the way to the Moon! 🚀",
+  "did_you_know": "An ostrich's eye is bigger than its brain! Each eye is about 2 inches wide, roughly the size of a billiard ball. 🐦"
 }
