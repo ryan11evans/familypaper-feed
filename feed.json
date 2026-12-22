@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "news": [
     {
-      "emoji": "🐱",
+      "emoji": "💅",
       "tag": "Animals",
-      "headline": "Donut the Cat Sets a World Record for the Loudest Miaow",
-      "body": "Donut, a fluffy four-year-old Siberian cat from Nottingham, England, has been crowned the world's loudest miaowing pet cat by Guinness World Records. His biggest miaow reached 82.7 decibels, about as loud as a vacuum cleaner! Donut is deaf, but he still knows how to make himself heard, and he also holds a record for the most Instagram followers of any deaf cat, with 1.1 million fans.",
+      "headline": "Edinburgh Zoo Monkey Gets a Bright Pink Manicure",
+      "body": "Kibanzi, a L'Hoest monkey at Edinburgh Zoo, broke her arm and needed an operation. To keep her from picking at her stitches, vets painted her nails bright pink with non-toxic polish. She was so fascinated by the manicure that she left her stitches alone, and she has now made a full recovery!",
       "source_name": "BBC Newsround",
-      "url": "https://www.bbc.co.uk/newsround/articles/c5y4j4p4wy8yo"
+      "url": "https://www.bbc.co.uk/newsround/articles/cm200r3vye9yo"
     },
     {
       "emoji": "🎄",
-      "tag": "Space",
-      "headline": "NASA Finds a Reindeer, a Snow Angel and a Christmas Tree in Space",
-      "body": "NASA shared festive pictures from its Chandra X-ray Observatory and other telescopes showing star-forming clouds that look like holiday sights. One cloud looks like a snow angel with two glowing wings, another looks like a red-nosed reindeer, and the Christmas Tree Nebula looks like a blue spruce. The shapes appear because young stars light up the gas and dust around them.",
+      "tag": "Art",
+      "headline": "Prague Turns Kindergarten Drawings Into Christmas Lights",
+      "body": "In Prague's third district, Christmas lights shaped like kindergarten drawings are lighting up the streets. Twelve designs, including a reindeer, a snowman, Santa Claus, and a present, were copied carefully from children's original art. The lights are set to stay up until January 6.",
       "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/"
+      "url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/"
     },
     {
-      "emoji": "🐊",
-      "tag": "Animals",
-      "headline": "Big Crocodiles Return to Colombia's Orinoco River",
-      "body": "Colombia released 19 adult Orinoco crocodiles, each weighing more than 550 pounds, back into the Orinoco River. It was the first time such large, grown-up crocodiles were returned to the river, giving this critically endangered reptile a better chance to thrive in the wild. The crocodiles help keep rivers and wetlands healthy, and officials say many more releases are coming.",
-      "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/"
+      "emoji": "🎈",
+      "tag": "Space",
+      "headline": "NASA Launches a Giant Science Balloon Over Antarctica",
+      "body": "NASA launched the first scientific balloon of its Antarctic season from a site near McMurdo Station. The balloon floated about 127,000 feet above Earth, carrying a telescope called EXCITE. The telescope studies the air around planets that orbit other stars.",
+      "source_name": "NASA",
+      "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/"
     }
   ],
-  "fun_fact": "The Moon has moonquakes! Some of them can shake for more than 10 minutes, much longer than most earthquakes on Earth. 🌙",
+  "fun_fact": "An earthworm has five pairs of tiny hearts that help pump its blood through its body! 🪱",
   "joke": {
-    "q": "What do you call a snowman with a six-pack?",
-    "a": "An abdominal snowman! ⛄"
+    "q": "What do elves learn in school?",
+    "a": "The elf-abet! 🧝"
   },
   "riddle": {
-    "q": "What can travel all around the world while staying in one corner?",
-    "a": "A stamp! ✉️"
+    "q": "What has branches, but no leaves, trunk, or fruit?",
+    "a": "A bank! 🏦"
   },
   "word_of_the_day": {
-    "word": "festive",
-    "meaning": "happy and cheerful, like a celebration or holiday",
-    "sentence": "NASA shared festive pictures of space clouds shaped like holiday decorations."
+    "word": "dazzling",
+    "meaning": "extremely bright, or so impressive that it amazes people",
+    "sentence": "Kindergarten drawings became dazzling Christmas lights on the streets of Prague."
   },
-  "this_day_in_history": "On December 21, 1968, Apollo 8 launched from Florida, carrying the first astronauts to travel all the way to the Moon! 🚀",
-  "did_you_know": "An ostrich's eye is bigger than its brain! Each eye is about 2 inches wide, roughly the size of a billiard ball. 🐦"
+  "this_day_in_history": "On December 22, 1956, Colo was born at the Columbus Zoo, the first gorilla ever born in a zoo! 🦍",
+  "did_you_know": "A woodpecker's tongue bone is so long that it winds around the outside of its skull and helps cushion its brain! 🐦"
 }
