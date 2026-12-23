@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "news": [
     {
-      "emoji": "💅",
+      "emoji": "🦒",
       "tag": "Animals",
-      "headline": "Edinburgh Zoo Monkey Gets a Bright Pink Manicure",
-      "body": "Kibanzi, a L'Hoest monkey at Edinburgh Zoo, broke her arm and needed an operation. To keep her from picking at her stitches, vets painted her nails bright pink with non-toxic polish. She was so fascinated by the manicure that she left her stitches alone, and she has now made a full recovery!",
+      "headline": "Rare Okapi Calf Born at London Zoo in Time for Christmas",
+      "body": "A rare okapi calf named Tai has been born at London Zoo, the zoo's first okapi birth in six years. Okapis are sometimes called \"forest giraffes\" because they are the giraffe's closest living relative. Tai is already tottering around by his mum's side.",
       "source_name": "BBC Newsround",
-      "url": "https://www.bbc.co.uk/newsround/articles/cm200r3vye9yo"
+      "url": "https://www.bbc.co.uk/newsround/articles/cwe8556xpm56o"
     },
     {
-      "emoji": "🎄",
-      "tag": "Art",
-      "headline": "Prague Turns Kindergarten Drawings Into Christmas Lights",
-      "body": "In Prague's third district, Christmas lights shaped like kindergarten drawings are lighting up the streets. Twelve designs, including a reindeer, a snowman, Santa Claus, and a present, were copied carefully from children's original art. The lights are set to stay up until January 6.",
-      "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/"
-    },
-    {
-      "emoji": "🎈",
+      "emoji": "🧑‍🚀",
       "tag": "Space",
-      "headline": "NASA Launches a Giant Science Balloon Over Antarctica",
-      "body": "NASA launched the first scientific balloon of its Antarctic season from a site near McMurdo Station. The balloon floated about 127,000 feet above Earth, carrying a telescope called EXCITE. The telescope studies the air around planets that orbit other stars.",
-      "source_name": "NASA",
-      "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/"
+      "headline": "Seven Space Travelers Get Ready for Christmas Aboard the Space Station",
+      "body": "Seven astronauts and cosmonauts will spend Christmas about 250 miles above Earth on the International Space Station. The crew recently posed for a festive photo wearing Santa and elf hats. Past crews have decorated with stockings and small trees, shared presents, and called their families back home.",
+      "source_name": "BBC Newsround",
+      "url": "https://www.bbc.co.uk/newsround/articles/c64gngrze49go"
+    },
+    {
+      "emoji": "🐟",
+      "tag": "Ocean",
+      "headline": "Ancient Underwater Forests Become \"Peat Reefs\" Full of Sea Life",
+      "body": "Scientists found ancient forests off the coast of Mozambique that were swallowed by the sea thousands of years ago. The old peat now forms underwater \"peat reefs\" where sharks, turtles, dugongs, and baby fish find food and shelter. One scientist said what was once a forest floor is now a nursery for reef fish.",
+      "source_name": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/"
     }
   ],
-  "fun_fact": "An earthworm has five pairs of tiny hearts that help pump its blood through its body! 🪱",
+  "fun_fact": "An okapi's tongue is so long, about 14 to 18 inches, that it can lick its own ears! 👅",
   "joke": {
-    "q": "What do elves learn in school?",
-    "a": "The elf-abet! 🧝"
+    "q": "Where do reindeer go to get their hair cut?",
+    "a": "The deer-dresser! 🦌"
   },
   "riddle": {
-    "q": "What has branches, but no leaves, trunk, or fruit?",
-    "a": "A bank! 🏦"
+    "q": "What kind of tree can fit in a hand?",
+    "a": "A palm tree! 🌴"
   },
   "word_of_the_day": {
-    "word": "dazzling",
-    "meaning": "extremely bright, or so impressive that it amazes people",
-    "sentence": "Kindergarten drawings became dazzling Christmas lights on the streets of Prague."
+    "word": "inquisitive",
+    "meaning": "curious and eager to learn or find out about things",
+    "sentence": "The inquisitive okapi calf explored its new home at the zoo."
   },
-  "this_day_in_history": "On December 22, 1956, Colo was born at the Columbus Zoo, the first gorilla ever born in a zoo! 🦍",
-  "did_you_know": "A woodpecker's tongue bone is so long that it winds around the outside of its skull and helps cushion its brain! 🐦"
+  "this_day_in_history": "On December 23, 1986, the Voyager airplane landed after nine days in the air, becoming the first plane to fly around the world without stopping or refueling! ✈️",
+  "did_you_know": "A shrimp's heart is in its head! 🦐"
 }
