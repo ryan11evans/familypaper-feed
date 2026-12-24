@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "news": [
     {
-      "emoji": "🦒",
-      "tag": "Animals",
-      "headline": "Rare Okapi Calf Born at London Zoo in Time for Christmas",
-      "body": "A rare okapi calf named Tai has been born at London Zoo, the zoo's first okapi birth in six years. Okapis are sometimes called \"forest giraffes\" because they are the giraffe's closest living relative. Tai is already tottering around by his mum's side.",
-      "source_name": "BBC Newsround",
-      "url": "https://www.bbc.co.uk/newsround/articles/cwe8556xpm56o"
-    },
-    {
-      "emoji": "🧑‍🚀",
-      "tag": "Space",
-      "headline": "Seven Space Travelers Get Ready for Christmas Aboard the Space Station",
-      "body": "Seven astronauts and cosmonauts will spend Christmas about 250 miles above Earth on the International Space Station. The crew recently posed for a festive photo wearing Santa and elf hats. Past crews have decorated with stockings and small trees, shared presents, and called their families back home.",
-      "source_name": "BBC Newsround",
-      "url": "https://www.bbc.co.uk/newsround/articles/c64gngrze49go"
-    },
-    {
-      "emoji": "🐟",
-      "tag": "Ocean",
-      "headline": "Ancient Underwater Forests Become \"Peat Reefs\" Full of Sea Life",
-      "body": "Scientists found ancient forests off the coast of Mozambique that were swallowed by the sea thousands of years ago. The old peat now forms underwater \"peat reefs\" where sharks, turtles, dugongs, and baby fish find food and shelter. One scientist said what was once a forest floor is now a nursery for reef fish.",
+      "emoji": "🪂",
+      "tag": "Kindness",
+      "headline": "Planes Drop a Record 300 Holiday Bundles to Remote Pacific Islands",
+      "body": "For 75 Christmases, Operation Christmas Drop has delivered holiday cheer by parachute. This year, cargo plane crews dropped a record 300 bundles of food, supplies, and gifts to 63 Pacific islands separated by hundreds of miles of ocean. Each bundle is a big box weighing about 440 pounds, packed with things like rice, fishing line, school supplies, toys, books, and clothing.",
       "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/"
+      "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/"
+    },
+    {
+      "emoji": "🚀",
+      "tag": "Space",
+      "headline": "SpaceX Catches Both Parts of Its Starship Rocket From One Launch",
+      "body": "In a world first, both stages of a rocket were caught in mid-air after the same launch. SpaceX sent its Starship rocket up on December 21 and caught the giant Super Heavy booster just minutes later. About 22 and a half hours after liftoff, the upper part of the rocket was caught too. Catching rockets helps them fly again.",
+      "source_name": "BBC Newsround",
+      "url": "https://www.bbc.co.uk/newsround/articles/ck799ngxqprqo"
+    },
+    {
+      "emoji": "🎄",
+      "tag": "Family",
+      "headline": "102-Year-Old \"Mimmie\" Stitches Christmas Ornaments for Her Great-Grandkids",
+      "body": "Every December, a package arrives for each of Toni Tuttle's nine great-grandchildren, holding a Christmas ornament she stitched by hand. The 102-year-old, whom her family calls Mimmie, has made about 129 of them over 22 years. This year's ornaments are already in the mail, and she has started on next year's, including one shaped like a delivery van piled with presents.",
+      "source_name": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/"
     }
   ],
-  "fun_fact": "An okapi's tongue is so long, about 14 to 18 inches, that it can lick its own ears! 👅",
+  "fun_fact": "The Eiffel Tower grows taller in summer! When the iron heats up, it expands, and the tower can get more than 6 inches taller. 🗼",
   "joke": {
-    "q": "Where do reindeer go to get their hair cut?",
-    "a": "The deer-dresser! 🦌"
+    "q": "What do you call a snowman in July?",
+    "a": "A puddle! ⛄"
   },
   "riddle": {
-    "q": "What kind of tree can fit in a hand?",
-    "a": "A palm tree! 🌴"
+    "q": "The more there is of it, the less anyone can see. What is it?",
+    "a": "Darkness! 🌑"
   },
   "word_of_the_day": {
-    "word": "inquisitive",
-    "meaning": "curious and eager to learn or find out about things",
-    "sentence": "The inquisitive okapi calf explored its new home at the zoo."
+    "word": "luminous",
+    "meaning": "giving off light; shining or glowing",
+    "sentence": "The luminous full moon lit up the snowy night."
   },
-  "this_day_in_history": "On December 23, 1986, the Voyager airplane landed after nine days in the air, becoming the first plane to fly around the world without stopping or refueling! ✈️",
-  "did_you_know": "A shrimp's heart is in its head! 🦐"
+  "this_day_in_history": "On December 24, 1818, the Christmas carol \"Silent Night\" was sung for the first time, in the village of Oberndorf, Austria! 🎶",
+  "did_you_know": "A comet's tail always points away from the Sun, so a comet can travel tail-first on its way back out to deep space! ☄️"
 }
