@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "news": [
     {
-      "emoji": "🪂",
-      "tag": "Kindness",
-      "headline": "Planes Drop a Record 300 Holiday Bundles to Remote Pacific Islands",
-      "body": "For 75 Christmases, Operation Christmas Drop has delivered holiday cheer by parachute. This year, cargo plane crews dropped a record 300 bundles of food, supplies, and gifts to 63 Pacific islands separated by hundreds of miles of ocean. Each bundle is a big box weighing about 440 pounds, packed with things like rice, fishing line, school supplies, toys, books, and clothing.",
+      "emoji": "🦦",
+      "tag": "Animals",
+      "headline": "Eurasian Otters Return to Seoul's Han River After 30 Years",
+      "body": "Eurasian river otters are back in the Han River, which runs through Seoul, South Korea. Scientists counted 27 otters there in 2026, up from just one in 2016. The otters had disappeared from that stretch of river in 1986, and they came back after years of turning concrete banks into greener places with trees and room for wildlife.",
       "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/"
+      "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/"
     },
     {
-      "emoji": "🚀",
+      "emoji": "🌳",
+      "tag": "Invention",
+      "headline": "A New App Helps People Find Nearby Ancient Trees",
+      "body": "A software designer who loves old trees built an app called Ancient Trees. It shows old or quirky trees nearby, including ones the designer calls worth a detour. People have already listed thousands of trees in dozens of countries, including 608 trees in 125 cities in the United States.",
+      "source_name": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/"
+    },
+    {
+      "emoji": "🌕",
       "tag": "Space",
-      "headline": "SpaceX Catches Both Parts of Its Starship Rocket From One Launch",
-      "body": "In a world first, both stages of a rocket were caught in mid-air after the same launch. SpaceX sent its Starship rocket up on December 21 and caught the giant Super Heavy booster just minutes later. About 22 and a half hours after liftoff, the upper part of the rocket was caught too. Catching rockets helps them fly again.",
+      "headline": "Amazing Supermoon Pictures Light Up the Christmas Sky",
+      "body": "December's full Cold Moon was the third and final supermoon of 2026. A supermoon is a full moon that happens when the Moon is at its closest point to Earth, so it looks a little bigger and brighter than usual. People around the world took pictures of it, including one in Somerset, England, near St. Michael's Tower on Glastonbury Tor.",
       "source_name": "BBC Newsround",
-      "url": "https://www.bbc.co.uk/newsround/articles/ck799ngxqprqo"
-    },
-    {
-      "emoji": "🎄",
-      "tag": "Family",
-      "headline": "102-Year-Old \"Mimmie\" Stitches Christmas Ornaments for Her Great-Grandkids",
-      "body": "Every December, a package arrives for each of Toni Tuttle's nine great-grandchildren, holding a Christmas ornament she stitched by hand. The 102-year-old, whom her family calls Mimmie, has made about 129 of them over 22 years. This year's ornaments are already in the mail, and she has started on next year's, including one shaped like a delivery van piled with presents.",
-      "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/"
+      "url": "https://www.bbc.co.uk/newsround/articles/cqgmmv2mj20no"
     }
   ],
-  "fun_fact": "The Eiffel Tower grows taller in summer! When the iron heats up, it expands, and the tower can get more than 6 inches taller. 🗼",
+  "fun_fact": "A sea otter has the densest fur of any mammal, with up to about a million hairs in a single square inch! 🦦",
   "joke": {
-    "q": "What do you call a snowman in July?",
-    "a": "A puddle! ⛄"
+    "q": "Why did the orange stop in the middle of the road?",
+    "a": "Because it ran out of juice! 🍊"
   },
   "riddle": {
-    "q": "The more there is of it, the less anyone can see. What is it?",
-    "a": "Darkness! 🌑"
+    "q": "What goes through towns and over hills but never moves?",
+    "a": "A road! 🛣️"
   },
   "word_of_the_day": {
-    "word": "luminous",
-    "meaning": "giving off light; shining or glowing",
-    "sentence": "The luminous full moon lit up the snowy night."
+    "word": "radiant",
+    "meaning": "shining brightly",
+    "sentence": "The radiant supermoon lit up the Christmas sky."
   },
-  "this_day_in_history": "On December 24, 1818, the Christmas carol \"Silent Night\" was sung for the first time, in the village of Oberndorf, Austria! 🎶",
-  "did_you_know": "A comet's tail always points away from the Sun, so a comet can travel tail-first on its way back out to deep space! ☄️"
+  "this_day_in_history": "On December 25, 1642, Isaac Newton was born in England. He grew up to explain how gravity pulls things toward the ground! 🍎",
+  "did_you_know": "Owls can turn their heads about 270 degrees, because their eyes cannot move much inside their sockets! 🦉"
 }
