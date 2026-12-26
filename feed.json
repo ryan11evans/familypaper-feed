@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "news": [
     {
-      "emoji": "🦦",
-      "tag": "Animals",
-      "headline": "Eurasian Otters Return to Seoul's Han River After 30 Years",
-      "body": "Eurasian river otters are back in the Han River, which runs through Seoul, South Korea. Scientists counted 27 otters there in 2026, up from just one in 2016. The otters had disappeared from that stretch of river in 1986, and they came back after years of turning concrete banks into greener places with trees and room for wildlife.",
+      "emoji": "🧦",
+      "tag": "Kindness",
+      "headline": "\"Sock Kid\" Wraps Up 10 Years of Winter Donations",
+      "body": "Aiden Silverton was 7 when he noticed a hole in a stranger's sock and worried that those feet were cold. He spent his paper-route savings on socks, and neighbors helped collect more. Over 10 years, the Kentucky teen known as the \"Sock Kid\" gathered more than 20,000 socks, hats, gloves, scarves, and coats for people who needed them.",
       "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/"
+      "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/"
     },
     {
-      "emoji": "🌳",
-      "tag": "Invention",
-      "headline": "A New App Helps People Find Nearby Ancient Trees",
-      "body": "A software designer who loves old trees built an app called Ancient Trees. It shows old or quirky trees nearby, including ones the designer calls worth a detour. People have already listed thousands of trees in dozens of countries, including 608 trees in 125 cities in the United States.",
+      "emoji": "🛷",
+      "tag": "Holidays",
+      "headline": "An Old Ambulance Becomes Santa's Sleigh for a Toy Drive",
+      "body": "A company called Lease End turned a beat-up 1990 Ford ambulance into Santa's sleigh. The team added Christmas lights, speakers, a snow machine, and a festive coat of paint. Then they used the sleigh to collect and deliver Christmas gifts for families who needed a little help for the holidays.",
       "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/"
+      "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/"
     },
     {
-      "emoji": "🌕",
+      "emoji": "📡",
       "tag": "Space",
-      "headline": "Amazing Supermoon Pictures Light Up the Christmas Sky",
-      "body": "December's full Cold Moon was the third and final supermoon of 2026. A supermoon is a full moon that happens when the Moon is at its closest point to Earth, so it looks a little bigger and brighter than usual. People around the world took pictures of it, including one in Somerset, England, near St. Michael's Tower on Glastonbury Tor.",
+      "headline": "Scientists Hear a Mysterious Radio Signal From a Distant Star",
+      "body": "Scientists picked up a mysterious radio signal from a star called GJ 725A, about 11.5 light years from Earth. A light year is how far light travels in one year. Nobody knows exactly what made the signal, but scientists say there is no evidence that aliens sent it. It is the lowest radio frequency ever confirmed from a star system outside our solar system.",
       "source_name": "BBC Newsround",
-      "url": "https://www.bbc.co.uk/newsround/articles/cqgmmv2mj20no"
+      "url": "https://www.bbc.com/newsround/articles/c8g46435w4e4o"
     }
   ],
-  "fun_fact": "A sea otter has the densest fur of any mammal, with up to about a million hairs in a single square inch! 🦦",
+  "fun_fact": "A platypus is one of the few mammals that lay eggs. The only other egg-laying mammals are echidnas! 🥚",
   "joke": {
-    "q": "Why did the orange stop in the middle of the road?",
-    "a": "Because it ran out of juice! 🍊"
+    "q": "Why did the snowman bring a map?",
+    "a": "Because he wanted to find the North Pole! 🗺️"
   },
   "riddle": {
-    "q": "What goes through towns and over hills but never moves?",
-    "a": "A road! 🛣️"
+    "q": "What can be cracked, made, told, and played?",
+    "a": "A joke! 😄"
   },
   "word_of_the_day": {
-    "word": "radiant",
-    "meaning": "shining brightly",
-    "sentence": "The radiant supermoon lit up the Christmas sky."
+    "word": "thoughtful",
+    "meaning": "thinking about other people and their feelings",
+    "sentence": "The thoughtful teen collected winter socks for people who needed them."
   },
-  "this_day_in_history": "On December 25, 1642, Isaac Newton was born in England. He grew up to explain how gravity pulls things toward the ground! 🍎",
-  "did_you_know": "Owls can turn their heads about 270 degrees, because their eyes cannot move much inside their sockets! 🦉"
+  "this_day_in_history": "On December 26, 1966, the first Kwanzaa was celebrated in Los Angeles. It is a seven-day holiday about family, community, and culture! 🕯️",
+  "did_you_know": "Rainbows are actually full circles. From the ground, people usually see only part of the circle, like an arc! 🌈"
 }
