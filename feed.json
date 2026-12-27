@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "news": [
     {
-      "emoji": "🧦",
-      "tag": "Kindness",
-      "headline": "\"Sock Kid\" Wraps Up 10 Years of Winter Donations",
-      "body": "Aiden Silverton was 7 when he noticed a hole in a stranger's sock and worried that those feet were cold. He spent his paper-route savings on socks, and neighbors helped collect more. Over 10 years, the Kentucky teen known as the \"Sock Kid\" gathered more than 20,000 socks, hats, gloves, scarves, and coats for people who needed them.",
-      "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/"
+      "emoji": "🦛",
+      "tag": "Animals",
+      "headline": "Poppy the Pygmy Hippo Gets a Baby Brother",
+      "body": "Metro Richmond Zoo in Virginia welcomed a baby pygmy hippo on December 21. The little male is the first son of parents Iris and Corwin, and his big sister is Poppy. He weighed 13 pounds at his first checkup, and grown pygmy hippos can weigh up to 600 pounds.",
+      "source_name": "Metro Richmond Zoo",
+      "url": "https://metrorichmondzoo.com/newsroom/pygmy-hippo-poppy-gets-a-baby-brother-for-christmas/"
     },
     {
-      "emoji": "🛷",
-      "tag": "Holidays",
-      "headline": "An Old Ambulance Becomes Santa's Sleigh for a Toy Drive",
-      "body": "A company called Lease End turned a beat-up 1990 Ford ambulance into Santa's sleigh. The team added Christmas lights, speakers, a snow machine, and a festive coat of paint. Then they used the sleigh to collect and deliver Christmas gifts for families who needed a little help for the holidays.",
-      "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/"
-    },
-    {
-      "emoji": "📡",
+      "emoji": "🤳",
       "tag": "Space",
-      "headline": "Scientists Hear a Mysterious Radio Signal From a Distant Star",
-      "body": "Scientists picked up a mysterious radio signal from a star called GJ 725A, about 11.5 light years from Earth. A light year is how far light travels in one year. Nobody knows exactly what made the signal, but scientists say there is no evidence that aliens sent it. It is the lowest radio frequency ever confirmed from a star system outside our solar system.",
-      "source_name": "BBC Newsround",
-      "url": "https://www.bbc.com/newsround/articles/c8g46435w4e4o"
+      "headline": "Curiosity Rover Sets a Mars Record and Takes a Selfie",
+      "body": "NASA's Curiosity rover set a record on December 23 for the longest-working mission on the surface of Mars. It has been exploring Gale Crater since 2012, for 5,112 Martian days. The rover took a selfie to celebrate, its first selfie in five years.",
+      "source_name": "NASA",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+    },
+    {
+      "emoji": "🚁",
+      "tag": "Space",
+      "headline": "Flying Drones Are Being Built to Scout the Moon",
+      "body": "Engineers at NASA's Jet Propulsion Laboratory are building a mission called MoonFall. It will send three flying drones to the Moon's south pole region by the end of 2028. The drones are inspired by Ingenuity, the tiny helicopter that flew on Mars.",
+      "source_name": "NASA JPL",
+      "url": "https://www.jpl.nasa.gov/news/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
     }
   ],
-  "fun_fact": "A platypus is one of the few mammals that lay eggs. The only other egg-laying mammals are echidnas! 🥚",
+  "fun_fact": "A cat can purr while it breathes in and while it breathes out! 🐱",
   "joke": {
-    "q": "Why did the snowman bring a map?",
-    "a": "Because he wanted to find the North Pole! 🗺️"
+    "q": "What do you call a dinosaur that crashes his car?",
+    "a": "Tyrannosaurus wrecks! 🚗"
   },
   "riddle": {
-    "q": "What can be cracked, made, told, and played?",
-    "a": "A joke! 😄"
+    "q": "What kind of band never plays music?",
+    "a": "A rubber band! 🎸"
   },
   "word_of_the_day": {
-    "word": "thoughtful",
-    "meaning": "thinking about other people and their feelings",
-    "sentence": "The thoughtful teen collected winter socks for people who needed them."
+    "word": "determined",
+    "meaning": "not giving up, even when something is hard",
+    "sentence": "The determined rover kept exploring Mars for thousands of days."
   },
-  "this_day_in_history": "On December 26, 1966, the first Kwanzaa was celebrated in Los Angeles. It is a seven-day holiday about family, community, and culture! 🕯️",
-  "did_you_know": "Rainbows are actually full circles. From the ground, people usually see only part of the circle, like an arc! 🌈"
+  "this_day_in_history": "On December 27, 1831, the ship HMS Beagle set sail from England with young scientist Charles Darwin aboard, starting a famous voyage around the world! ⛵",
+  "did_you_know": "Dolphins can sleep with one eye open. One half of the brain rests while the other half stays awake! 🐬"
 }
