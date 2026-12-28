@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "news": [
     {
-      "emoji": "🦛",
-      "tag": "Animals",
-      "headline": "Poppy the Pygmy Hippo Gets a Baby Brother",
-      "body": "Metro Richmond Zoo in Virginia welcomed a baby pygmy hippo on December 21. The little male is the first son of parents Iris and Corwin, and his big sister is Poppy. He weighed 13 pounds at his first checkup, and grown pygmy hippos can weigh up to 600 pounds.",
-      "source_name": "Metro Richmond Zoo",
-      "url": "https://metrorichmondzoo.com/newsroom/pygmy-hippo-poppy-gets-a-baby-brother-for-christmas/"
+      "emoji": "🌸",
+      "tag": "History",
+      "headline": "Ancient Flower Mosaic Found Where Aristotle Taught",
+      "body": "Archaeologists in northern Greece uncovered a mosaic floor made of thousands of tiny pebbles. It is about 2,500 years old and was found in a royal school at Mieza, where Aristotle taught the young Alexander the Great. The floor shows a huge flower, with lilies, roses, and other blossoms.",
+      "source_name": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/"
     },
     {
-      "emoji": "🤳",
+      "emoji": "💧",
+      "tag": "Earth",
+      "headline": "Los Angeles Saves Enough Rain to Fill 5,000 Pools",
+      "body": "After December storms, Los Angeles captured and stored 3.3 billion gallons of rainwater. That is enough to fill more than 5,000 Olympic-sized swimming pools. The water can be saved underground and later cleaned so people can use it.",
+      "source_name": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/"
+    },
+    {
+      "emoji": "4️⃣",
       "tag": "Space",
-      "headline": "Curiosity Rover Sets a Mars Record and Takes a Selfie",
-      "body": "NASA's Curiosity rover set a record on December 23 for the longest-working mission on the surface of Mars. It has been exploring Gale Crater since 2012, for 5,112 Martian days. The rover took a selfie to celebrate, its first selfie in five years.",
+      "headline": "A River Valley Looks Like the Number 4 From Space",
+      "body": "NASA shared a satellite picture of the Bear River valley, which bends so sharply that it looks like the number 4. The river runs through corners of Utah, Wyoming, and Idaho. It even makes a big U-turn and ends only about 90 miles from where it starts.",
       "source_name": "NASA",
-      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
-    },
-    {
-      "emoji": "🚁",
-      "tag": "Space",
-      "headline": "Flying Drones Are Being Built to Scout the Moon",
-      "body": "Engineers at NASA's Jet Propulsion Laboratory are building a mission called MoonFall. It will send three flying drones to the Moon's south pole region by the end of 2028. The drones are inspired by Ingenuity, the tiny helicopter that flew on Mars.",
-      "source_name": "NASA JPL",
-      "url": "https://www.jpl.nasa.gov/news/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/"
     }
   ],
-  "fun_fact": "A cat can purr while it breathes in and while it breathes out! 🐱",
+  "fun_fact": "A male penguin may offer a smooth pebble to the penguin he hopes will be his mate! 🐧",
   "joke": {
-    "q": "What do you call a dinosaur that crashes his car?",
-    "a": "Tyrannosaurus wrecks! 🚗"
+    "q": "Why don't eggs tell jokes?",
+    "a": "They'd crack each other up! 🥚"
   },
   "riddle": {
-    "q": "What kind of band never plays music?",
-    "a": "A rubber band! 🎸"
+    "q": "What is spelled incorrectly in every dictionary?",
+    "a": "The word \"incorrectly\"!"
   },
   "word_of_the_day": {
-    "word": "determined",
-    "meaning": "not giving up, even when something is hard",
-    "sentence": "The determined rover kept exploring Mars for thousands of days."
+    "word": "mosaic",
+    "meaning": "a picture made from many small pieces",
+    "sentence": "The ancient mosaic was made from thousands of tiny pebbles."
   },
-  "this_day_in_history": "On December 27, 1831, the ship HMS Beagle set sail from England with young scientist Charles Darwin aboard, starting a famous voyage around the world! ⛵",
-  "did_you_know": "Dolphins can sleep with one eye open. One half of the brain rests while the other half stays awake! 🐬"
+  "this_day_in_history": "On December 28, 1895, the Lumière brothers showed short movies to a paying audience in Paris, a day remembered as the birth of cinema! 🎬",
+  "did_you_know": "Sharks do not have bones. Their skeletons are made of cartilage, the same bendy material found in the tip of a nose! 🦈"
 }
