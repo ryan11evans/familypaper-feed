@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "news": [
     {
-      "emoji": "🌸",
-      "tag": "History",
-      "headline": "Ancient Flower Mosaic Found Where Aristotle Taught",
-      "body": "Archaeologists in northern Greece uncovered a mosaic floor made of thousands of tiny pebbles. It is about 2,500 years old and was found in a royal school at Mieza, where Aristotle taught the young Alexander the Great. The floor shows a huge flower, with lilies, roses, and other blossoms.",
-      "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/"
-    },
-    {
-      "emoji": "💧",
+      "emoji": "🌊",
       "tag": "Earth",
-      "headline": "Los Angeles Saves Enough Rain to Fill 5,000 Pools",
-      "body": "After December storms, Los Angeles captured and stored 3.3 billion gallons of rainwater. That is enough to fill more than 5,000 Olympic-sized swimming pools. The water can be saved underground and later cleaned so people can use it.",
+      "headline": "London Plans to Uncover Rivers Hidden Underground",
+      "body": "Some of London's rivers were buried underground long ago. City Hall now wants to bring more of these hidden streams back into the sunlight. One restored stream already became wetlands that give wildlife a home and hold floodwater during heavy rain.",
       "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/"
+      "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/"
     },
     {
-      "emoji": "4️⃣",
+      "emoji": "🚀",
       "tag": "Space",
-      "headline": "A River Valley Looks Like the Number 4 From Space",
-      "body": "NASA shared a satellite picture of the Bear River valley, which bends so sharply that it looks like the number 4. The river runs through corners of Utah, Wyoming, and Idaho. It even makes a big U-turn and ends only about 90 miles from where it starts.",
+      "headline": "NASA's Artemis III Rocket Rolls Out to the Launch Pad",
+      "body": "NASA slowly moved the Artemis III rocket to Launch Pad 39B in Florida on December 28. A giant crawler carried the 212-foot-tall stack about 4 miles, creeping along at less than 1 mile per hour. Teams will practice fueling the rocket and test new connections before a future flight.",
       "source_name": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/"
+      "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/"
+    },
+    {
+      "emoji": "🎓",
+      "tag": "People",
+      "headline": "99-Year-Old Becomes His University's Oldest Graduate",
+      "body": "Ed Cerni finished college at age 99, becoming the oldest graduate in the history of the University of Central Florida. He left school in eighth grade to help his family, then spent years working toward the degree he still wanted. About 8,000 people stood and cheered when he crossed the stage.",
+      "source_name": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/"
     }
   ],
-  "fun_fact": "A male penguin may offer a smooth pebble to the penguin he hopes will be his mate! 🐧",
+  "fun_fact": "Cows have best friends, and they can get stressed when they are kept apart from them! 🐄",
   "joke": {
-    "q": "Why don't eggs tell jokes?",
-    "a": "They'd crack each other up! 🥚"
+    "q": "Why can't a nose be 12 inches long?",
+    "a": "Because then it would be a foot! 👃"
   },
   "riddle": {
-    "q": "What is spelled incorrectly in every dictionary?",
-    "a": "The word \"incorrectly\"!"
+    "q": "What gets sharper the more it is used?",
+    "a": "A brain! 🧠"
   },
   "word_of_the_day": {
-    "word": "mosaic",
-    "meaning": "a picture made from many small pieces",
-    "sentence": "The ancient mosaic was made from thousands of tiny pebbles."
+    "word": "tributary",
+    "meaning": "a smaller stream that flows into a larger river",
+    "sentence": "A buried tributary in London was brought back above ground."
   },
-  "this_day_in_history": "On December 28, 1895, the Lumière brothers showed short movies to a paying audience in Paris, a day remembered as the birth of cinema! 🎬",
-  "did_you_know": "Sharks do not have bones. Their skeletons are made of cartilage, the same bendy material found in the tip of a nose! 🦈"
+  "this_day_in_history": "On December 29, 1902, Scott Joplin copyrighted \"The Entertainer,\" a lively piano tune that people still enjoy today! 🎹",
+  "did_you_know": "Kangaroos cannot walk backwards. Their big feet and strong tail get in the way! 🦘"
 }
