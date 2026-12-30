@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "news": [
     {
-      "emoji": "🌊",
+      "emoji": "🐶",
+      "tag": "Animals",
+      "headline": "Meet Max, the Puppy Living at the Vatican",
+      "body": "A fluffy six-month-old Chow Chow named Max has a new home at the Vatican. The puppy was given to Pope Leo in mid-November, and people who live and work there help take care of him. Photos of Max playing in the Vatican grounds have made lots of people smile.",
+      "source_name": "BBC Newsround",
+      "url": "https://www.bbc.co.uk/newsround/articles/c6x22rj9newgo"
+    },
+    {
+      "emoji": "⚾",
+      "tag": "Sports",
+      "headline": "Giants Outfielder Turns Hits Into Help for Kids",
+      "body": "San Francisco Giants outfielder Jung Hoo Lee promised a gift for every hit he made this season. He finished with 149 hits, then added extra money, and gave about $18,600 to a children's rehabilitation hospital in Seoul. The hospital uses donations to help kids with disabilities practice moving and grow stronger.",
+      "source_name": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/"
+    },
+    {
+      "emoji": "🛰️",
       "tag": "Earth",
-      "headline": "London Plans to Uncover Rivers Hidden Underground",
-      "body": "Some of London's rivers were buried underground long ago. City Hall now wants to bring more of these hidden streams back into the sunlight. One restored stream already became wetlands that give wildlife a home and hold floodwater during heavy rain.",
-      "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/"
-    },
-    {
-      "emoji": "🚀",
-      "tag": "Space",
-      "headline": "NASA's Artemis III Rocket Rolls Out to the Launch Pad",
-      "body": "NASA slowly moved the Artemis III rocket to Launch Pad 39B in Florida on December 28. A giant crawler carried the 212-foot-tall stack about 4 miles, creeping along at less than 1 mile per hour. Teams will practice fueling the rocket and test new connections before a future flight.",
+      "headline": "A Lake Swirl Looks Like the Number 2 From Space",
+      "body": "NASA shared a photo of Lake Skadar, on the border of Montenegro and Albania, where swirling sediment looks like the number 2. An astronaut on the space station took the picture. It is part of NASA's countdown to 2027, which features places on Earth shaped like numbers.",
       "source_name": "NASA",
-      "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/"
-    },
-    {
-      "emoji": "🎓",
-      "tag": "People",
-      "headline": "99-Year-Old Becomes His University's Oldest Graduate",
-      "body": "Ed Cerni finished college at age 99, becoming the oldest graduate in the history of the University of Central Florida. He left school in eighth grade to help his family, then spent years working toward the degree he still wanted. About 8,000 people stood and cheered when he crossed the stage.",
-      "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/"
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/"
     }
   ],
-  "fun_fact": "Cows have best friends, and they can get stressed when they are kept apart from them! 🐄",
+  "fun_fact": "A chameleon can move its two eyes in different directions at the same time! 🦎",
   "joke": {
-    "q": "Why can't a nose be 12 inches long?",
-    "a": "Because then it would be a foot! 👃"
+    "q": "What kind of dog loves a day at the beach?",
+    "a": "A hot dog! 🌭"
   },
   "riddle": {
-    "q": "What gets sharper the more it is used?",
-    "a": "A brain! 🧠"
+    "q": "What is brown and sticky?",
+    "a": "A stick! 🌳"
   },
   "word_of_the_day": {
-    "word": "tributary",
-    "meaning": "a smaller stream that flows into a larger river",
-    "sentence": "A buried tributary in London was brought back above ground."
+    "word": "sediment",
+    "meaning": "tiny bits of sand, dirt, or rock carried by water",
+    "sentence": "Swirling sediment in Lake Skadar looked like the number 2."
   },
-  "this_day_in_history": "On December 29, 1902, Scott Joplin copyrighted \"The Entertainer,\" a lively piano tune that people still enjoy today! 🎹",
-  "did_you_know": "Kangaroos cannot walk backwards. Their big feet and strong tail get in the way! 🦘"
+  "this_day_in_history": "On December 30, 1924, astronomer Edwin Hubble announced that Andromeda is its own galaxy, far beyond the Milky Way! 🌌",
+  "did_you_know": "Dalmatians are born completely white, and their famous black spots appear as they grow! 🐶"
 }
