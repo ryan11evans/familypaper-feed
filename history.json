@@ -1507,6 +1507,25 @@
       "word_of_the_day": "horizon",
       "this_day_in_history": "On December 31, 1879, Thomas Edison showed off his electric light in Menlo Park, New Jersey, lighting a street for the public! 💡",
       "did_you_know": "The Moon is slowly drifting away from Earth, by about 1.5 inches each year! 🌙"
+    },
+    {
+      "date": "2027-01-01",
+      "headlines": [
+        "Satellite Pictures Spell Out 2027",
+        "Rare Wave Clouds Roll Across a Northern Ireland Sky",
+        "The Quadrantid Meteor Shower Peaks January 3 and 4"
+      ],
+      "urls": [
+        "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+        "https://www.bbc.com/newsround/articles/c6lyywe327j9o",
+        "https://www.bbc.co.uk/newsround/articles/ce9177mme55o"
+      ],
+      "fun_fact": "Peanuts are not really nuts! They grow underground and are legumes, the same plant family as peas and beans. 🥜",
+      "joke": "Why did the calendar look so tired?",
+      "riddle": "What comes once in a minute, twice in a moment, but never in a thousand years?",
+      "word_of_the_day": "annual",
+      "this_day_in_history": "On January 1, 1892, Ellis Island opened in New York Harbor, and Annie Moore, a teenager from Ireland, was the first immigrant welcomed there! 🗽",
+      "did_you_know": "A dog's nose print is unique, just like a person's fingerprint! 🐶"
     }
   ]
 }

@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "news": [
     {
-      "emoji": "🐈",
-      "tag": "Animals",
-      "headline": "Rare Wild Cats Return to the Saudi Desert",
-      "body": "Conservationists returned two Arabian caracals, a male and a female, to a reserve in Saudi Arabia. These wild cats had not been recorded in the country's northwest since the 1990s. The pair is part of a program working to bring back animals that once lived in the desert.",
-      "source_name": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/"
-    },
-    {
-      "emoji": "🚀",
+      "emoji": "🛰️",
       "tag": "Space",
-      "headline": "Astronauts Finish Three Spacewalks to Fix the Station",
-      "body": "Two astronauts completed three spacewalks in six days to repair the International Space Station. NASA's Anil Menon and Canadian astronaut Joshua Kutryk fixed part of the station's cooling system. Their last spacewalk lasted 6 hours and 27 minutes, and they even took a few selfies.",
-      "source_name": "BBC Newsround",
-      "url": "https://www.bbc.co.uk/newsround/articles/cwm22d6v3klxo"
+      "headline": "Satellite Pictures Spell Out 2027",
+      "body": "NASA shared a collage of satellite and astronaut photos in which cyclones, rock, sediment, and snow form the numbers 2, 0, 2, and 7. Lined up, the natural shapes spell the new year. The picture wraps up NASA's countdown to 2027.",
+      "source_name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
     },
     {
-      "emoji": "☁️",
+      "emoji": "🌊",
       "tag": "Earth",
-      "headline": "A Long Cloud Looks Like the Number 1",
-      "body": "NASA shared a satellite picture of a long cloud over New Zealand's South Island that stretches into the shape of a 1. The cloud is a lenticular cloud, known locally as the Taieri Pet. It is part of NASA's countdown to 2027, which features sights on Earth shaped like numbers.",
-      "source_name": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/"
+      "headline": "Rare Wave Clouds Roll Across a Northern Ireland Sky",
+      "body": "Clouds that look like giant waves rolling across the sky were photographed along the County Antrim coast in Northern Ireland. They are called Kelvin-Helmholtz clouds, and they form when a faster layer of air moves over a slower layer below. The Met Office calls them one of the most striking and rare kinds of cloud.",
+      "source_name": "BBC Newsround",
+      "url": "https://www.bbc.com/newsround/articles/c6lyywe327j9o"
+    },
+    {
+      "emoji": "🌠",
+      "tag": "Space",
+      "headline": "The Quadrantid Meteor Shower Peaks January 3 and 4",
+      "body": "The Quadrantid meteor shower is active from December 28, 2026, to January 12, 2027, and it peaks early in the new year, on January 3 and 4. It is known for bright fireballs, which are bigger flashes of light that can last longer than an ordinary meteor streak. The streaks come from tiny bits of dust, about the size of a grain of sand, burning up in Earth's atmosphere.",
+      "source_name": "BBC Newsround",
+      "url": "https://www.bbc.co.uk/newsround/articles/ce9177mme55o"
     }
   ],
-  "fun_fact": "Cats cannot taste sweetness. They are missing the taste receptors that let people enjoy sugary treats! 🐱",
+  "fun_fact": "Peanuts are not really nuts! They grow underground and are legumes, the same plant family as peas and beans. 🥜",
   "joke": {
-    "q": "What do you call a fake noodle?",
-    "a": "An impasta! 🍝"
+    "q": "Why did the calendar look so tired?",
+    "a": "It had a lot of dates! 📅"
   },
   "riddle": {
-    "q": "What starts with P, ends with E, and has thousands of letters?",
-    "a": "A post office! ✉️"
+    "q": "What comes once in a minute, twice in a moment, but never in a thousand years?",
+    "a": "The letter M! 🔤"
   },
   "word_of_the_day": {
-    "word": "horizon",
-    "meaning": "the line where the land or sea seems to meet the sky",
-    "sentence": "From high above, astronauts can see Earth's curved horizon."
+    "word": "annual",
+    "meaning": "happening once every year",
+    "sentence": "New Year's Day is an annual celebration in many places around the world."
   },
-  "this_day_in_history": "On December 31, 1879, Thomas Edison showed off his electric light in Menlo Park, New Jersey, lighting a street for the public! 💡",
-  "did_you_know": "The Moon is slowly drifting away from Earth, by about 1.5 inches each year! 🌙"
+  "this_day_in_history": "On January 1, 1892, Ellis Island opened in New York Harbor, and Annie Moore, a teenager from Ireland, was the first immigrant welcomed there! 🗽",
+  "did_you_know": "A dog's nose print is unique, just like a person's fingerprint! 🐶"
 }
