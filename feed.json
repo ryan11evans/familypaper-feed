@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "news": [
     {
-      "emoji": "🛰️",
-      "tag": "Space",
-      "headline": "Satellite Pictures Spell Out 2027",
-      "body": "NASA shared a collage of satellite and astronaut photos in which cyclones, rock, sediment, and snow form the numbers 2, 0, 2, and 7. Lined up, the natural shapes spell the new year. The picture wraps up NASA's countdown to 2027.",
-      "source_name": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
+      "emoji": "⛵",
+      "tag": "Adventure",
+      "headline": "A Middle School's Mini Sailboat Crosses the Ocean",
+      "body": "Students at Newport Middle School in North Carolina built a tiny sailboat called Mr. Boat-Jangles and sent it out to sea. After 197 days, a family walking on a beach in Cornwall, England, found it. The project is run by Educational Passages, which helps students build mini boats and connect with people in other countries.",
+      "source_name": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/"
     },
     {
-      "emoji": "🌊",
-      "tag": "Earth",
-      "headline": "Rare Wave Clouds Roll Across a Northern Ireland Sky",
-      "body": "Clouds that look like giant waves rolling across the sky were photographed along the County Antrim coast in Northern Ireland. They are called Kelvin-Helmholtz clouds, and they form when a faster layer of air moves over a slower layer below. The Met Office calls them one of the most striking and rare kinds of cloud.",
+      "emoji": "🦣",
+      "tag": "Discovery",
+      "headline": "A 12-Year-Old Finds a Giant Mammoth Tooth",
+      "body": "Jess Davey, who is 12, found a strange tooth while walking on a beach in Suffolk, England. Scientists at the University of East Anglia said it belonged to a steppe mammoth, the largest kind of mammoth. The tooth likely came from an animal about 4 meters tall.",
       "source_name": "BBC Newsround",
-      "url": "https://www.bbc.com/newsround/articles/c6lyywe327j9o"
+      "url": "https://www.bbc.co.uk/newsround/articles/c9e88v1yd00lo"
     },
     {
-      "emoji": "🌠",
-      "tag": "Space",
-      "headline": "The Quadrantid Meteor Shower Peaks January 3 and 4",
-      "body": "The Quadrantid meteor shower is active from December 28, 2026, to January 12, 2027, and it peaks early in the new year, on January 3 and 4. It is known for bright fireballs, which are bigger flashes of light that can last longer than an ordinary meteor streak. The streaks come from tiny bits of dust, about the size of a grain of sand, burning up in Earth's atmosphere.",
-      "source_name": "BBC Newsround",
-      "url": "https://www.bbc.co.uk/newsround/articles/ce9177mme55o"
+      "emoji": "🐈",
+      "tag": "Animals",
+      "headline": "Wildcats Have Kittens in England After 100 Years",
+      "body": "European wildcats have had kittens in the English countryside for the first time in more than 100 years. Trail cameras spotted the young cats in the Forest of Selwood in Somerset, after 36 wildcats were released into nearby woodlands. The conservation group Keep It Wild says the cats are surviving and breeding.",
+      "source_name": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/"
     }
   ],
-  "fun_fact": "Peanuts are not really nuts! They grow underground and are legumes, the same plant family as peas and beans. 🥜",
+  "fun_fact": "An ostrich egg is the biggest egg laid by any bird alive today. One egg can weigh about 3 pounds! 🥚",
   "joke": {
-    "q": "Why did the calendar look so tired?",
-    "a": "It had a lot of dates! 📅"
+    "q": "Why did the popcorn go to the movies?",
+    "a": "It wanted to be a star! 🍿"
   },
   "riddle": {
-    "q": "What comes once in a minute, twice in a moment, but never in a thousand years?",
-    "a": "The letter M! 🔤"
+    "q": "What starts with E, ends with E, and has only one letter?",
+    "a": "An envelope! ✉️"
   },
   "word_of_the_day": {
-    "word": "annual",
-    "meaning": "happening once every year",
-    "sentence": "New Year's Day is an annual celebration in many places around the world."
+    "word": "journey",
+    "meaning": "a trip from one place to another",
+    "sentence": "The tiny sailboat made a long journey across the ocean."
   },
-  "this_day_in_history": "On January 1, 1892, Ellis Island opened in New York Harbor, and Annie Moore, a teenager from Ireland, was the first immigrant welcomed there! 🗽",
-  "did_you_know": "A dog's nose print is unique, just like a person's fingerprint! 🐶"
+  "this_day_in_history": "On January 2, 1959, the spacecraft Luna 1 launched and became the first human-made object to escape Earth's gravity! 🚀",
+  "did_you_know": "A rabbit's teeth never stop growing, so rabbits chew on hay and plants to keep them trimmed! 🐰"
 }
